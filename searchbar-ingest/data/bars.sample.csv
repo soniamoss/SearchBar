@@ -1,0 +1,6 @@
+bar_name,neighborhood,address,music_type,vibe,best_days,latitude,longitude
+Example College Bar,College Area,"1000 Example Ave, San Diego, CA 92115",Top 40,College Bar,"Thursday, Friday, Saturday",,
+Example Rooftop,,"200 Sample St, San Diego, CA 92101",EDM,Upscale,Fri/Sat,,
+Example Cantina,Pacific Beach,"300 Placeholder Blvd, San Diego, CA 92109",latin mixed,restaurant bar,Tue;Thu,,
+Example Missing Days,North Park,"400 Test Way, San Diego, CA 92104",Rock,,,,
+Example Bad Music,Hillcrest,"500 Demo Dr, San Diego, CA 92103",Jazz,Speakeasy,Wed,,

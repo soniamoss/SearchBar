@@ -1,0 +1,31 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API (test fixture — made-up bars, real response format)",
+  "osm3s": { "timestamp_osm_base": "2026-12-01T00:00:00Z", "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL." },
+  "elements": [
+    { "type": "node", "id": 1001, "lat": 32.7751234, "lon": -117.0712345,
+      "tags": { "amenity": "bar", "name": "Fixture College Tavern", "addr:housenumber": "5500", "addr:street": "Campanile Drive", "addr:city": "San Diego", "addr:postcode": "92115", "opening_hours": "Mo-Su 11:00-02:00", "website": "https://fixture-tavern.example" } },
+    { "type": "way", "id": 2002, "center": { "lat": 32.7712, "lon": -117.0301 },
+      "tags": { "amenity": "pub", "name": "Fixture Village Pub", "addr:housenumber": "8000", "addr:street": "La Mesa Boulevard", "addr:city": "La Mesa", "addr:postcode": "91942" } },
+    { "type": "node", "id": 1003, "lat": 32.7134, "lon": -117.1601,
+      "tags": { "amenity": "nightclub", "name": "Fixture Gaslamp Club" } },
+    { "type": "node", "id": 1004, "lat": 32.7963, "lon": -117.2541,
+      "tags": { "amenity": "bar", "name": "Fixture Beach Bar", "addr:housenumber": "700", "addr:street": "Garnet Avenue", "addr:postcode": "92109" } },
+    { "type": "way", "id": 2004, "center": { "lat": 32.79631, "lon": -117.25412 },
+      "tags": { "amenity": "bar", "name": "Fixture Beach Bar", "building": "yes", "addr:housenumber": "700", "addr:street": "Garnet Avenue", "addr:postcode": "92109" } },
+    { "type": "node", "id": 1005, "lat": 32.75, "lon": -117.13,
+      "tags": { "amenity": "bar" } },
+    { "type": "node", "id": 1006, "lat": 32.7480, "lon": -117.1300,
+      "tags": { "amenity": "bar", "name": "Fixture Upstairs Lounge", "addr:housenumber": "3000", "addr:street": "University Avenue", "addr:postcode": "92104" } },
+    { "type": "node", "id": 1007, "lat": 32.7481, "lon": -117.1301,
+      "tags": { "amenity": "bar", "name": "Fixture Downstairs Dive", "addr:housenumber": "3000", "addr:street": "University Avenue", "addr:postcode": "92104" } },
+    { "type": "node", "id": 1008, "lat": 32.7490, "lon": -117.2490,
+      "tags": { "amenity": "pub", "name": "Fixture Twin Pub", "addr:housenumber": "4900", "addr:street": "Newport Avenue", "addr:postcode": "92107" } },
+    { "type": "node", "id": 1009, "lat": 32.7500, "lon": -117.1500,
+      "tags": { "amenity": "pub", "name": "Fixture Twin Pub", "addr:housenumber": "1500", "addr:street": "Fifth Avenue", "addr:postcode": "92103" } },
+    { "type": "node", "id": 1010, "lat": 32.7620, "lon": -117.1450,
+      "tags": { "amenity": "biergarten", "name": "Fixture \"Hops, Malt & Co\" Garden", "addr:housenumber": "3900", "addr:street": "Park Boulevard", "addr:suburb": "University Heights", "addr:postcode": "92103" } },
+    { "type": "node", "id": 1011, "lat": 32.9500, "lon": -117.0400,
+      "tags": { "amenity": "bar", "name": "Fixture Unmapped Zip Bar", "addr:housenumber": "1", "addr:street": "Somewhere Road", "addr:postcode": "92064" } }
+  ]
+}
