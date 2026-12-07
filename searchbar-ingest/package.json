@@ -1,0 +1,29 @@
+{
+  "name": "searchbar-ingest",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare:bars": "npm run fetch:bars && npm run fill:addresses && npm run fill:neighborhoods && npm run clean:bars",
+    "fetch:bars": "node scripts/fetch-bars.mjs",
+    "fill:addresses": "node scripts/fill-addresses.mjs",
+    "fill:neighborhoods": "node scripts/fill-neighborhoods.mjs",
+    "clean:bars": "node scripts/clean-bars.mjs",
+    "ingest:bars": "node scripts/ingest-bars.mjs",
+    "verify": "node scripts/verify-bars.mjs",
+    "test": "node --test tests/unit.test.mjs tests/fetch.test.mjs tests/fill.test.mjs tests/neighborhood.test.mjs tests/clean.test.mjs",
+    "test:db:up": "docker compose -f docker-compose.test.yml up -d --wait",
+    "test:db:down": "docker compose -f docker-compose.test.yml down -v",
+    "test:integration": "node --test tests/integration.test.mjs",
+    "test:all": "npm run test:db:up && node --test tests/*.test.mjs; status=$?; npm run test:db:down; exit $status"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "csv-parse": "^7.0.3"
+  },
+  "devDependencies": {
+    "pg": "^8.23.1"
+  },
+  "engines": {
+    "node": ">=20.12"
+  }
+}

@@ -1,0 +1,29 @@
+# A local stand-in for Supabase's database + REST API, used by the integration tests.
+#   npm run test:db:up     start it
+#   npm run test:integration
+#   npm run test:db:down   stop it and wipe the data
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_PASSWORD: postgres
+    ports: ["54329:5432"]
+    volumes:
+      - ./tests/db/00-supabase-stub.sql:/docker-entrypoint-initdb.d/00-supabase-stub.sql:ro
+      - ./supabase/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./tests/db/02-supabase-grants.sql:/docker-entrypoint-initdb.d/02-supabase-grants.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres"]
+      interval: 1s
+      retries: 30
+  rest:
+    # PostgREST is the same server Supabase runs behind https://<project>.supabase.co/rest/v1
+    image: postgrest/postgrest:v12.2.3
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      PGRST_DB_URI: postgres://authenticator:authenticator_pw@db:5432/postgres
+      PGRST_DB_SCHEMAS: public
+      PGRST_DB_ANON_ROLE: anon
+      PGRST_JWT_SECRET: test-only-jwt-secret-at-least-32-characters-long
+    ports: ["54330:3000"]

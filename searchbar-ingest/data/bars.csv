@@ -1,0 +1,430 @@
+bar_name,neighborhood,address,music_type,vibe,best_days,latitude,longitude,osm_id,type,website,opening_hours,notes
+Jts Clubhouse Pub and Grill,Allied Gardens / Del Cerro,"5821 Mission Gorge Road, San Diego, CA 92120",,,,32.781179,-117.100946,node/365317200,bar,,,
+Longhorn Cafe & Saloon,Allied Gardens / Del Cerro,"6519 Mission Gorge Road, San Diego, CA 92120",,,,32.791622,-117.096611,node/365318270,bar,,,
+Pal Joeys,Allied Gardens / Del Cerro,"5147 Waring Road, San Diego, CA 92120",,,,32.790986,-117.081081,node/365317308,bar,https://paljoeys.net/,06:00-02:00,
+Border X Brewing,Barrio Logan,"2181 Logan Avenue, San Diego, CA 92113",,,,32.698124,-117.139786,node/6549507497,bar,https://borderxbrewing.com,Su 10:00-20:00; Mo-Th 14:00-22:00; Fr-Sa 12:00-23:00,
+Tapas Bar,Bonita,"4342 Bonita Road, Bonita, CA 91902",,,,32.660176,-117.034125,node/12729940882,bar,https://romescomexmed.com/page/tapas-bar,Tu-Th 17:00-22:00; Fr 17:00-01:00; Sa 17:00-23:00,
+Bar Sin Nombre,Chula Vista,"253 3rd Avenue, Chula Vista, CA 91910",,,,32.642959,-117.080367,node/5870511620,bar,https://www.barsinnombre.com/,,
+Dock's Cocktail Lounge,Chula Vista,"317 3rd Avenue, Chula Vista, CA 91910",,,,32.640682,-117.079498,node/13203997801,bar,,,
+Eastlake Tavern and Bowl,Chula Vista,"881 Showroom Place, Chula Vista, CA 91914",,,,32.651418,-116.954051,node/596833259,pub,https://bowlelt.com/,Su-Th 11:30-24:00; Fr-Sa 11:30-01:30,
+La Nacional,Chula Vista,"279 3rd Avenue, Chula Vista, CA 91910",,,,32.642116,-117.080043,node/13113861901,pub,https://la-nacional.weeblyte.com/,Mo-Th 15:00-00:00; Fr 12:00-01:30; Sa 09:00-01:30; Su 09:00-00:00,
+La Patrona,Chula Vista,"277 3rd Avenue, Chula Vista, CA 91910",,,,32.642196,-117.080073,node/13113865901,bar,,,
+Over The Border,Chula Vista,"3008 Main Street, Chula Vista, CA 91911",,,,32.595101,-117.068743,node/365318055,bar,,,
+Silver Dollar Cocktail Lounge,Chula Vista,"341;343 3rd Avenue, Chula Vista, CA 91910",,,,32.639855,-117.079162,node/5870510980,pub,,,
+The Balboa South,Chula Vista,"290 3rd Avenue, Chula Vista, CA 91910",,,,32.641686,-117.080237,node/13196444801,bar,https://thebalboasouth.com/,,
+Vogue Tavern,Chula Vista,"230 3rd Avenue, Chula Vista, CA 91910",,,,32.643645,-117.081013,node/13095072201,pub,https://voguetavern.com/,,
+El Salvador Pupuseria,City Heights,"3750 University Avenue, San Diego, CA 92105",,,,32.74992,-117.112154,node/365317537,bar,,,
+Fast Times,Clairemont,"3065 Clairemont Drive, San Diego, CA 92117",,,,32.795172,-117.193181,node/5818288874,bar,https://fasttimessd.com,Mo-Th 15:00-21:00; Fr 15:00-23:00; Sa 11:00-23:00; Su 11:00-20:00,
+The Watering Hole Bar,Clairemont,"4766 Clairemont Mesa Boulevard, San Diego, CA 92117",,,,32.8357,-117.187998,node/365318191,bar,,,
+3 Kings Hookah Lounge,College Area,"7059 El Cajon Boulvard East, San Diego, CA 92115",,,,32.768416,-117.04571,node/365317354,bar,,,
+Majorette,College Area,"6344 El Cajon Boulevard, San Diego, CA 92115",,,,32.764368,-117.062198,node/365318135,bar,https://www.barmajorette.com/,,
+Oggi's Pizza Express Bar,College Area,"153 Aztec Center, San Diego, CA 92115",,,,32.773549,-117.069347,node/3445556239,bar,,,
+The Boulevard,College Area,"6949 El Cajon Boulevard, San Diego, CA 92115",,,,32.768483,-117.048088,node/365317889,bar,,,
+"The Dog Society Cafe, Bar, and Groomers",College Area,"6331 University Avenue, San Diego, CA 92115",,,,32.754156,-117.058994,node/11168607137,bar,https://dogsocietysd.com,,
+The Luau,College Area,"7123 El Cajon Boulevard, San Diego, CA 92115",,,,32.768545,-117.044258,node/11168777437,bar,https://www.theluaubar.com,Mo-Th 17:00-00:00; Fr-Su 14:00-01:00,
+Til-Two Club,College Area,"4746 El Cajon Boulevard, San Diego, CA 92115",,,,32.756199,-117.092473,node/3843181070,bar,,,
+Coronado Brewing Company (Coronado),Coronado,"154 Orange Avenue, Coronado, CA 92118",,,,32.697874,-117.173293,way/363141081,pub,,,"Renamed from ""Coronado Brewing Company"" (another location has the same name)"
+Island Sports and Spirits,Coronado,"100 Orange Avenue, Coronado, CA 92118",,,,32.698726,-117.17273,way/363141073,bar,,,
+Mc Ps Pub,Coronado,"1107 Orange Avenue, Coronado, CA 92118",,,,32.684603,-117.178734,node/4360771592,bar,http://www.mcpspub.com,,
+5 O'Clock Somewhere Rooftop Bar,Downtown / Gaslamp,"616 J Street, San Diego, CA 92101",,,,32.709568,-117.158788,way/1205194545,bar,https://www.margaritavilleresorts.com/margaritaville-hotel-san-diego/eat-drink/5-oclock-somewhere-rooftop-bar,"Su-Th 11:00-22:00, Fr-Sa 11:00-23:00",
+analog bar,Downtown / Gaslamp,"801 5th Avenue, San Diego, CA 92101",,,,32.713748,-117.159995,node/3804832757,bar,http://www.analogbar.com,We-Fr 17:00-00:00;Sa 10:00-02:00;Su 10:00-03:00,
+BarleyMash,Downtown / Gaslamp,"600 5th Avenue, San Diego, CA 92101",,,,32.711686,-117.160345,node/5831142370,pub,http://barleymash.com/,,
+Blarney Stone Pub (Downtown / Gaslamp),Downtown / Gaslamp,"502 5th Avenue, San Diego, CA 92101",,,,32.710641,-117.160293,node/9215210418,pub,,,"Renamed from ""Blarney Stone Pub"" (another location has the same name)"
+Bloom Nightclub,Downtown / Gaslamp,"919 4th Avenue, San Diego, CA 92101",,,,32.714815,-117.160628,node/6469328685,nightclub,https://www.bloomdtsd.com/,Fr-Sa 21:00-02:00,
+Bottle Rocket Bar & Grill,Downtown / Gaslamp,,,,,32.713808,-117.149334,node/4297226990,bar,,,No street address in OpenStreetMap — please add it; Address lookup: no house number found near the map pin — please add the address by hand
+Bottlecraft Little Italy,Downtown / Gaslamp,"2252 India Street, San Diego, CA 92101",,,,32.727992,-117.17034,node/3884039544,bar,,,
+Brew 30 California Taps,Downtown / Gaslamp,"1 Market Place, San Diego, CA 92101",,,,32.710658,-117.168607,way/564390807,pub,,,
+Burgeon at The Arbor - Little Italy,Downtown / Gaslamp,"1388 Kettner Boulevard, San Diego, CA 92101",,,,32.719294,-117.169357,node/9498280519,pub,https://burgeonbeer.com/pages/the-arbor,Su 11:00-21:00; Mo-Th 12:00-21:00; Fr-Sa 11:00-22:00,Address looked up from map location (about 19 m away) — double-check it
+Casablanca Lounge,Downtown / Gaslamp,"836 5th Avenue, San Diego, CA 92101",,,,32.714109,-117.160329,node/9215079087,bar,https://casablancasd.net/,,
+Charade,Downtown / Gaslamp,"1867 Fifth Ave, San Diego, CA 92101",,,,32.724608,-117.160003,relation/14106976,bar,https://www.charadespeakeasy.com/,,
+Cherry Bomb,Downtown / Gaslamp,"2237 1st Avenue, San Diego, CA 92101",,,,32.728819,-117.163546,node/5529581788,bar,,,
+Coin-Op Game Room (Downtown / Gaslamp),Downtown / Gaslamp,"789 6th Avenue, San Diego, CA 92101",,,,32.713465,-117.159083,node/9215079082,bar,https://coinopgaslamp.com/,,"Renamed from ""Coin-Op Game Room"" (another location has the same name)"
+Double Black Lounge Bar & Kitchen,Downtown / Gaslamp,"534 5th Avenue, San Diego, CA 92101",,,,32.710922,-117.160299,node/9215210426,bar,,,
+Double Deuce,Downtown / Gaslamp,"540 F Street, San Diego, CA 92101",,,,32.71376,-117.15941,node/597092134,bar,https://doubledeucesd.com/,,
+El After Social Club,Downtown / Gaslamp,"815 5th Avenue, San Diego, CA 92101",,,,32.713915,-117.159995,node/3804832857,nightclub,https://elaftersocialclub.com/,,
+Eppig Brewing,Downtown / Gaslamp,"795 J Street, San Diego, CA 92101",,,,32.708773,-117.157559,node/5190989421,bar,,,
+F6ix,Downtown / Gaslamp,"526 East F Street, San Diego, CA 92101",,,,32.71373,-117.159683,node/14253699201,bar,https://f6ixsd.com/,,
+Fifth & Rose,Downtown / Gaslamp,"550 J Street, San Diego, CA 92101",,,,32.709611,-117.15974,node/14028312944,bar,https://www.pendry.com/san-diego/dining/fifth-rose/,Mo-Th 15:00-00:00; Fr-Sa 12:00-01:00; Su 12:00-00:00,
+Fluxx,Downtown / Gaslamp,"500 4th Avenue, San Diego, CA 92101",,,,32.710625,-117.161202,node/3890027002,nightclub,https://www.fluxxsd.com/,,
+Freddy's Chophouse,Downtown / Gaslamp,"554 4th Avenue, San Diego, CA 92101",,,,32.710983,-117.161191,node/596607941,pub,https://freddyschophouse.com/,,
+Gaslamp BBQ,Downtown / Gaslamp,"524 Island Avenue, San Diego, CA 92101",,,,32.71055,-117.159895,node/13242236001,bar,http://gaslampbbqca.com/,Fr-Sa 11:00-02:00; Su-Th 11:00-12:00,
+Gaslamp Tavern,Downtown / Gaslamp,"868 5th Avenue, San Diego, CA 92101",,,,32.714526,-117.160308,node/9215079083,bar,https://www.gaslamptavern.com/,,
+Henry's Pub,Downtown / Gaslamp,"618 5th Avenue, San Diego, CA 92101",,,,32.711918,-117.160306,node/9215079098,pub,https://www.henryspub.com/,,
+Hong Kong Nite Club,Downtown / Gaslamp,"1023 10th Avenue, San Diego, CA 92101",,,,32.715985,-117.155338,way/31807501,bar,,,
+Jewel Box,Downtown / Gaslamp,"1600 Broadway, San Diego, CA 92101",,,,32.715256,-117.149052,node/365318169,bar,,,
+Kiku Room,Downtown / Gaslamp,"2812 Kettner Boulevard, San Diego, CA 92101",,,,32.732956,-117.173589,node/14254045103,bar,https://www.kikuroomsd.com/,,
+Mina Lounge,Downtown / Gaslamp,"650 6th Avenue, San Diego, CA 92101",,,,32.712034,-117.159412,node/9215079101,bar,http://www.minalounge.com/,,
+Moonshine Flats,Downtown / Gaslamp,"334 7th Avenue, San Diego, CA 92101",,,,32.708924,-117.158456,node/6311881709,bar,https://www.moonshineflats.com/,,
+Music Box,Downtown / Gaslamp,"1337 India Street, San Diego, CA 92101",,,,32.719428,-117.168031,way/959120738,nightclub,https://musicboxsd.com/,,
+Nova,Downtown / Gaslamp,"454 6th Avenue, San Diego, CA 92101",,,,32.710178,-117.15949,way/31808231,nightclub,https://novasd.com,Fr-Sa 21:00-02:30,
+Odysea Bar,Downtown / Gaslamp,"1 park blvd, san diego, CA 92101",,,,32.703093,-117.159005,node/14125808664,bar,,,
+Onyx Room Nightclub,Downtown / Gaslamp,"852 5th Avenue, San Diego, CA 92101",,,,32.714388,-117.160314,node/9215079085,nightclub,https://www.onyxroom.com/,,
+Party Time Liquor,Downtown / Gaslamp,"1350 6th Avenue, San Diego, CA 92101",,,,32.719134,-117.159504,node/12015187010,bar,,,
+Patrick's Gaslamp Pub,Downtown / Gaslamp,"428 F Street, San Diego, CA 92101",,,,32.71374,-117.160564,node/365317957,bar,https://www.patricksgaslamppub.com/,Mo-Fr 10:00-02:00;Sa-Su 09:00-02:00,
+Prohibition Lounge,Downtown / Gaslamp,"548 5th Avenue, San Diego, CA 92101",,,,32.711097,-117.160284,node/9215210424,nightclub,https://prohibitionsd.com/,,
+Side Bar,Downtown / Gaslamp,"536 Market Street, San Diego, CA 92101",,,,32.711685,-117.15939,node/9215079100,bar,https://www.sidebarsd.com/,,
+Sro Lounge,Downtown / Gaslamp,"1807 5th Avenue, San Diego, CA 92101",,,,32.724296,-117.160074,node/365317261,bar,,,
+Stone Brewing Tap Room,Downtown / Gaslamp,"1202 Kettner Boulevard, San Diego, CA 92101",,,,32.71792,-117.16948,node/7110938323,bar,https://www.stonebrewing.com/visit/outposts/kettner,Su-Th 12:00-21:00; Fr-Sa 12:00-22:00,
+Tabac,Downtown / Gaslamp,"589 3rd Avenue, San Diego, CA 92101",,,,32.711179,-117.1618,node/9215079111,bar,https://www.tabachookah.com/,,
+Taste and Thirst,Downtown / Gaslamp,"715 4th Avenue, San Diego, CA 92101",,,,32.712901,-117.16089,node/597046679,bar,https://www.tasteandthirst.com/,,
+The Balboa,Downtown / Gaslamp,"1863 5th Avenue, San Diego, CA 92101",,,,32.72497,-117.159943,node/9470175817,bar,https://www.thebalboabarandgrill.com/,Tu-Su 16:00-22:00,
+The Casbah,Downtown / Gaslamp,"2501 Kettner Boulevard, San Diego, CA 92101",,,,32.730262,-117.171792,way/31810165,bar,,,
+The Field Irish Pub,Downtown / Gaslamp,"544 5th Avenue, San Diego, CA 92101",,,,32.711056,-117.160286,node/9215210425,pub,,,
+The Tipsy Crow,Downtown / Gaslamp,"770 F Street, San Diego, CA 92101",,,,32.713473,-117.160461,way/31809565,bar,https://thetipsycrow.com/,,
+The Whiskey House,Downtown / Gaslamp,"420 3rd Avenue, San Diego, CA 92101",,,,32.70972,-117.162235,way/498782115,bar,https://www.thewhiskeyhousesd.com,,
+Tivoli Bar and Grill,Downtown / Gaslamp,"505 6th Avenue, San Diego, CA 92101",,,,32.710574,-117.158922,way/377357190,bar,https://tivoli-bar-and-grill.restaurants-world.net,Mo-We 12:00-26:00; Th-Su 11:00-26:00,
+Trailer Park After Dark,Downtown / Gaslamp,"835 5th Avenue, San Diego, CA 92101",,,,32.714241,-117.159997,node/9215079086,bar,https://www.trailerparkafterdark-sandiego.com/,,
+Tropical Savor Bar & Grill,Downtown / Gaslamp,"729 4th Avenue, San Diego, CA 92101",,,,32.71303,-117.160907,node/9215079092,bar,https://www.tropicalsavorbarandgrill.com/,,
+Urban Bar & Grill,Downtown / Gaslamp,"827 5th Avenue, San Diego, CA 92101",,,,32.714064,-117.16,node/3804821757,bar,https://www.urbanbarandgrill.com/,Su-Th 16:00-22:00;Fr-Sa 16:00-00:00,
+Villains Brewing Company,Downtown / Gaslamp,"903 Island Avenue, San Diego, CA 92101",,,,32.710248,-117.156268,node/596378228,bar,https://www.villainsbrewingcompany.com/,"Mo-Th,Su 11:00-22:00; Fr-Sa 11:00-23:00",
+Whiskey Girl,Downtown / Gaslamp,"714 5th Avenue, San Diego, CA 92101",,,,32.712786,-117.160443,way/32502619,nightclub,https://whiskeygirl.com/,,
+You & Yours Distilling Co,Downtown / Gaslamp,"1495 G Street, San Diego, CA 92101",,,,32.712425,-117.150601,node/6439432982,bar,https://youandyours.com/,We-Fr 16:00-22:00; Sa 12:00-22:00; Su 12:00-18:00+,
+Young Blood,Downtown / Gaslamp,"777 East G Street, San Diego, CA 92101",,,,32.712447,-117.157634,node/12912843001,bar,,Mo-Su 18:00-02:00,
+Creative Creature Brewing Company,El Cajon,"110 North Magnolia Avenue, El Cajon, CA 92020",,,,32.795554,-116.962715,node/9357102719,pub,,,
+Hooleys,El Cajon,"2955 Jamacha Road, El Cajon, CA 92019",,,,32.737147,-116.939942,node/7087181406,pub,https://www.hooleys.com/,,
+La Fiesta Night Club,El Cajon,"533 East Main Street, El Cajon, CA 92020",,,,32.79471,-116.955586,way/993796390,nightclub,,,
+Main Tap Tavern,El Cajon,"518 East Main Street, El Cajon, CA 92020",,,,32.795128,-116.956029,node/9181622388,bar,http://www.maintaptavern.com/,,
+Press Box Sports Lounge,El Cajon,"2990 Jamacha Road, El Cajon, CA 92019",,,,32.740407,-116.942165,node/8851530502,bar,,,
+Quarter Deck Inn Cocktails,El Cajon,"979 Broadway, El Cajon, CA 92021",,,,32.807294,-116.948777,way/957710387,bar,http://quarterdeckcocktails.com/,,
+Sideways Bar,El Cajon,"1078 Estes Street, El Cajon, CA 92020",,,,32.781245,-116.967308,node/14353402102,bar,,Mo-Su 18:00-02:00,
+Speak Easy,El Cajon,"1130 Broadway, El Cajon, CA 92021",,,,32.80802,-116.943091,way/957710390,bar,,,
+The Blarney Stone Pub,El Cajon,"330 North 2nd Street, El Cajon, CA 92021",,,,32.799311,-116.936608,way/995061689,bar,,,
+Black Sabbath,Golden Hill,"4280 Market Street, San Diego, CA 92102",,,,32.71172,-117.102982,node/365318165,bar,,,
+Bock,Golden Hill,"1521 30th Street, San Diego, CA 92102",,,,32.721765,-117.130006,node/13247308603,bar,https://www.bockbar.com/,Mo-Th 12:00-00:00; Fr-Sa 12:00-00:00; Su 10:00-23:00,
+Fernside,Golden Hill,"1946 Fern Street, San Diego, CA 92102",,,,32.726361,-117.129441,way/614553012,bar,,,
+South Park Brewing,Golden Hill,"1517 30th Street, San Diego, CA 92102",,,,32.721711,-117.130071,node/4442511168,bar,,,
+Spin Nightclub,Golden Hill,"2028 Hancock Street, San Diego, CA 92102",,,,32.744565,-117.18811,way/959156180,nightclub,https://spinnightclub.com/,,
+Alibi,Hillcrest,"1403 University Avenue, San Diego, CA 92103",,,,32.748289,-117.151061,node/365317734,bar,,,
+AWOL,Hillcrest,"1469 University Avenue, San Diego, CA 92103",,,,32.748258,-117.149682,node/14344240072,bar,,,
+Caliph Piano Bar and Lounge,Hillcrest,"3100 5th Avenue, San Diego, CA 92103",,,,32.737835,-117.16057,node/365317752,bar,,,
+EQ San Diego,Hillcrest,"1271 University Avenue, San Diego, CA 92103",,,,32.748106,-117.151964,way/31844204,nightclub,https://www.eqsandiego.com/,,
+Flicks,Hillcrest,"1017 University Avenue, San Diego, CA 92103",,,,32.74825,-117.15478,node/356358180,bar,,,
+Gossip Grill,Hillcrest,"1220 University Avenue, San Diego, CA 92103",,,,32.748728,-117.152903,node/1448557328,bar,http://www.thegossipgrill.com,,
+Hillcrest Brewing Company,Hillcrest,"1458 University Avenue, San Diego, CA 92103",,,,32.749045,-117.149858,node/1974496732,pub,https://hillcrestbrewingcompany.com/,,
+Hundred Proof,Hillcrest,"4130 Park Boulevard, San Diego, CA 92103",,,,32.753082,-117.146693,node/596178960,bar,,,
+North Park Beer Company,Hillcrest,"3095 5th Avenue, San Diego, CA 92103",,,,32.737541,-117.160199,node/13568754314,pub,,,
+Numbers,Hillcrest,"3811 Park Boulevard, San Diego, CA 92103",,,,32.747724,-117.146013,node/365317542,nightclub,https://www.numberssd.com/,We-Sa 14:00+,
+Nunus Bar and Restaurant,Hillcrest,"506 Ivy Lane, San Diego, CA 92103",,,,32.742256,-117.160131,node/365317589,bar,,,
+Rich's San Diego,Hillcrest,"1071 University Avenue, San Diego, CA 92103",,,,32.748182,-117.154067,node/365317693,bar,,,
+The Brass Rail,Hillcrest,"3796 5th Avenue, San Diego, CA 92103",,,,32.74681,-117.160649,node/1974497779,bar,https://www.thebrassrailsd.com/,Mo-Tu 11:00-00:00; We-Su 11:00-02:00,
+Uptown Tavern,Hillcrest,"1238 University Avenue, San Diego, CA 92103",,,,32.748722,-117.152593,node/1974495839,bar,https://www.uptowntavernsd.com,,
+Urban Mo's Bar & Grill,Hillcrest,"308 University Avenue, San Diego, CA 92103",,,,32.74837,-117.162427,node/1974497743,bar,https://urbanmos.com/,Mo-Th 10:00-23:00; Fr 10:00-01:00; Sa 09:00-01:00; Su 09:00-23:00,
+Far East Rock,Imperial Beach,"987 Palm Avenue, Imperial Beach, CA 91932",,,,32.583598,-117.112242,node/365318064,bar,,,
+Little Bonanza,Imperial Beach,"940 Palm Avenue, Imperial Beach, CA 91932",,,,32.584272,-117.113423,node/365317182,bar,,,
+Mike Hess Brewing Imperial Beach,Imperial Beach,"805 Ocean Lane, Imperial Beach, CA 91932",,,,32.580725,-117.132079,node/6439509618,bar,https://www.mikehessbrewing.com/imperial-beach/,,
+Scoreboard Ii,Imperial Beach,"715 Palm Avenue, Imperial Beach, CA 91932",,,,32.583642,-117.112842,node/365318202,bar,,,
+Silver Sands,Imperial Beach,"995 Palm Avenue, Imperial Beach, CA 91932",,,,32.583649,-117.112077,node/365318119,bar,,,
+Ye Old Plank Inn,Imperial Beach,"24 Palm Avenue, Imperial Beach, CA 91932",,,,32.584128,-117.131983,node/365317845,bar,,,
+Blarney Stone Pub (Kearny Mesa / Linda Vista),Kearny Mesa / Linda Vista,"5617 Balboa Avenue, San Diego, CA 92111",,,,32.818388,-117.178453,node/2414042931,pub,,,"Renamed from ""Blarney Stone Pub"" (another location has the same name)"
+Carriage House Cocktails,Kearny Mesa / Linda Vista,"4690 Convoy Street, San Diego, CA 92111",,,,32.827012,-117.155765,node/365317824,bar,,"Mo-Th 15:00-02:00, Fr-Su 12:30-02:00",
+Kilowatt Brewing (Kearny Mesa / Linda Vista),Kearny Mesa / Linda Vista,"7576 Clairemont Mesa Boulevard, San Diego, CA 92111",,,,32.83311,-117.156464,node/7723071347,pub,https://kilowatt.beer/,Mo-Th 15:00-22:00; Fr-Sa 12:00-24:00; Su 13:00-20:00,"Renamed from ""Kilowatt Brewing"" (another location has the same name)"
+O'Brien's,Kearny Mesa / Linda Vista,"4646 Convoy Street, San Diego, CA 92111",,,,32.825246,-117.155881,node/365317739,bar,https://obrienspub.net,Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 11:00-19:00,
+Pockets Billiards & Brew,Kearny Mesa / Linda Vista,"5610 Kearny Mesa Road, San Diego, CA 92111",,,,32.836356,-117.139418,node/9411532269,bar,https://www.pocketsbilliardsandbrew.com/,,
+Realm of the 52 Remedies,Kearny Mesa / Linda Vista,"4805 Convoy Street, San Diego, CA 92111",,,,32.829421,-117.152768,node/14197452448,bar,https://www.52remedies.com,Su-Th 17:00-00:00; Fr-Sa 17:00-25:30,
+Societe Brewing Company,Kearny Mesa / Linda Vista,"8262 Clairemont Mesa Boulevard, San Diego, CA 92111",,,,32.833894,-117.146384,way/31817792,bar,https://societebrewing.com/,,
+The Hive,Kearny Mesa / Linda Vista,"4428 Convoy Street, San Diego, CA 92111",,,,32.820378,-117.156022,node/5102239723,bar,https://thehivesandiego.com/,,
+Mission Brewing (fka Rough Draft),La Jolla,"3869 Miramar Street, La Jolla, CA 92037",,,,32.87544,-117.223019,node/5388224317,bar,,Mo-Su 18:00-22:00,
+We Olive & Wine Bar,La Jolla,"1158 Prospect Street, San Diego, CA 92037",,,,32.848962,-117.273237,node/13375144501,bar,http://weolive.com/la-jolla/,,
+Deano's Pub,La Mesa,"5286 Baltimore Drive, La Mesa, CA 91942",,,,32.775485,-117.027902,node/365317873,bar,,,
+Helix Brewing Company,La Mesa,"8101 Commercial Street, La Mesa, CA 91942",,,,32.771975,-117.023416,node/11173427237,biergarten,https://drinkhelix.com/welcome,Su 12:00-19:00; Mo-Th 15:00-21:00; Fr-Sa 12:00-22:00,
+The Hills Pub,La Mesa,"8758 La Mesa Boulevard, La Mesa, CA 91941",,,,32.770719,-117.009023,node/365317486,bar,https://www.thehillspub.com,Mo-Th 11:00-00:00; Fr 11:00-02:00; Sa 10:00-02:00; Su 10:00-00:00,
+West Coast Smoke and Tap House,La Mesa,"6126 Lake Murray Boulevard, La Mesa, CA 91942",,,,32.791015,-117.021519,node/13444487187,bar,,,
+Wong's Golden Palace Dragon Room,La Mesa,"7128 University Avenue, La Mesa, CA 91941",,,,32.755066,-117.044802,node/12997976882,bar,,,
+Neon Moon Bar,Lakeside,"8203 Winter Gardens Boulevard, Lakeside, CA 92040",,,,32.826096,-116.933202,node/365318096,bar,https://www.worldfamousneonmoon.com/,Mo-Su 11:00-02:00,
+Dirk's Niteclub,Lemon Grove,"7662 Broadway, Lemon Grove, CA 91945",,,,32.742931,-117.032979,node/365317267,bar,,,
+Grovers Tavern,Lemon Grove,"3315 Buena Vista Avenue, Lemon Grove, CA 91945",,,,32.742103,-117.034099,way/1452501275,bar,,Mo-Su 13:00-23:00,
+Kcs Good Guys Tavern,Lemon Grove,"7340 Broadway, Lemon Grove, CA 91945",,,,32.742855,-117.039812,way/267539909,bar,,,
+Sportsmans Pub,Lemon Grove,"7346 Broadway, Lemon Grove, CA 91945",,,,32.742902,-117.03954,way/267539910,bar,,,
+Brewski's Bar & Arcade,Mira Mesa,"8670 Miramar Road, San Diego, CA 92126",,,,32.894325,-117.1374,node/365317863,bar,https://www.brewskissd.com/,,
+Goldfingers Gentlemen's club,Mira Mesa,"8660 Miramar Road, San Diego, CA 92126",,,,32.893937,-117.137383,node/9411532273,nightclub,https://www.sdgoldfingers.com/,,
+Thunderhawk Alements,Mira Mesa,"8675 Miralani Drive, San Diego, CA 92126",,,,32.895127,-117.136671,node/6920330316,bar,,We-Th 15:00-21:00; Fr 15:00-22:00; Sa 12:00-22:00; Su 15:00-21:00,
+Tomcat Bar & Grill,Mira Mesa,"9388 Mira Mesa Boulevard, San Diego, CA 92126",,,,32.917838,-117.123494,node/7723165720,bar,https://tomcatsportsbar.com,Mo-Su 10:30-01:30,
+Tommy Bahama Marlin Bar,Mission Valley,"Suite 305 Friars Road, San Diego, CA 92108",,,,32.767712,-117.167,node/12495149301,bar,,,
+Blind Lady Ale House,Normal Heights,"3416 Adams Avenue, San Diego, CA 92116",,,,32.763481,-117.120282,node/1791247876,pub,https://blindladyalehouse.com/,,
+Hopnonymous,Normal Heights,"3514 Adams Avenue, San Diego, CA 92116",,,,32.763452,-117.116906,node/14221200709,bar,https://hopnonymousbrewing.com/,Mo-We 15:00-21:00; Th-Fr 15:00-22:00; Sa 12:00-22:00; Su 12:00-19:00,
+Kensington Club,Normal Heights,"4077 Adams Avenue, San Diego, CA 92116",,,,32.763005,-117.107695,node/365317793,bar,http://kensingtonclubsd.com,,
+Park & Rec,Normal Heights,"4622 Park Boulevard, San Diego, CA 92116",,,,32.761267,-117.146494,node/596227912,bar,,,
+Rosie Ogradys Irish Pub,Normal Heights,"3402 Adams Avenue, San Diego, CA 92116",,,,32.763485,-117.120529,node/365317321,bar,https://rosieogradyssd.com/,Mo-Sa 11:00-02:00; Su 09:30-02:00,
+The Ould Sod,Normal Heights,"3373 Adams Avenue, San Diego, CA 92116",,,,32.763219,-117.121243,node/365317217,bar,https://theouldsod.com/,,
+The Rabbit Hole,Normal Heights,"3377 Adams Avenue, San Diego, CA 92116",,,,32.763106,-117.121058,way/959130335,pub,https://rabbitholesd.com/,,
+The Sycamore Den,Normal Heights,"3391 Adams Avenue, San Diego, CA 92116",,,,32.763201,-117.120941,node/365318207,bar,https://www.sycamoreden.com/,Mo-Th 17:00-02:00; Fr-Su 16:00-02:00,
+Triple Crown,Normal Heights,"3221 Adams Avenue, San Diego, CA 92116",,,,32.763229,-117.124531,node/596540994,pub,,,
+Banshee,North Park,"3519 El Cajon Boulevard, San Diego, CA 92104",,,,32.755008,-117.117608,way/31808828,bar,,Mo-Su 17:00-02:00,
+Belching Beaver Tasting Room (North Park),North Park,"4223 30th Street, San Diego, CA 92104",,,,32.754589,-117.129943,node/5102237121,bar,https://northpark.belchingbeaver.com,Mo 15:00-21:00; Tu-Th 15:00-22:00; Fr-Sa 12:00-00:00; Su 12:00-21:00,"Renamed from ""Belching Beaver Tasting Room"" (another location has the same name)"
+Bivouac Ciderworks,North Park,"3986 30th Street, San Diego, CA 92104",,,,32.750063,-117.130465,way/31801720,bar,https://www.bivouaccider.com,Tu-Th 12:00-21:00; 12:00-00:00,
+Bluefoot,North Park,"3404 30th Street, San Diego, CA 92104",,,,32.741361,-117.13037,node/766269156,bar,https://bluefootsd.com/,"Mo-Th 11:00-24:00, Fr 11:00-02:00, Sa 10:00-02:00, Su 10:00-24:00",
+Botanica Art & Cocktails,North Park,"3139 University Avenue, San Diego, CA 92104",,,,32.748334,-117.126252,node/596332292,bar,https://botanicabarsd.com,Su 17:00-22:00; Tu-Th 17:00-22:00; Fr-Sa 17:00-00:00,
+Coin-Op Game Room (North Park),North Park,"3926 30th Street, San Diego, CA 92104",,,,32.74902,-117.130419,node/5430484523,bar,https://coinopsd.com,Mo-Th 17:00-00:00; Fr 17:00-02:00; Sa 14:00-02:00; Su 14:00-00:00,"Renamed from ""Coin-Op Game Room"" (another location has the same name)"
+Crickets,North Park,"3333 El Cajon Boulevard, San Diego, CA 92104",,,,32.755009,-117.121539,node/365318132,bar,,,
+Little Bird Brewing,North Park,"3176 Thorn Street, San Diego, CA 92104",,,,32.739381,-117.125471,node/597068228,bar,,,
+Mike Hess Brewing,North Park,"3812 Grim Avenue, San Diego, CA 92104",,,,32.747706,-117.128479,node/596158252,pub,https://www.mikehessbrewing.com/north-park/,Su-Fr 12:00-22:00; Sa 12:00-23:00,
+Modern Times: North Park Flavordome,North Park,"3000 Upas Street, San Diego, CA 92104",,,,32.741563,-117.129946,node/4254798063,bar,,,
+One of Us,North Park,"3085 University Avenue, San Diego, CA 92104",,,,32.748272,-117.127369,node/14135111345,bar,https://www.oneofusbar.com/,Tu-Fr 16:00-22:00; Sa-Su 12:00-22:00; Mo off,
+Original 40 Brewing Company,North Park,"3117 University Avenue, San Diego, CA 92104",,,,32.748276,-117.126645,way/31842625,pub,https://original40brewing.com,,
+Part Time Lover,North Park,"3829 30th Street, San Diego, CA 92104",,,,32.747925,-117.129838,node/365317516,bar,https://www.parttimeloverhifi.com/,Mo-Su 16:00-02:00,
+Pretzels & Pints,North Park,"3812 Ray Street, San Diego, CA 92104",,,,32.747659,-117.12956,node/6313226245,bar,,,
+Seven Grand,North Park,"3054 University Avenue, San Diego, CA 92104",,,,32.748611,-117.128707,node/5102239721,bar,https://www.sevengrandbars.com/sd,Mo-Su 16:00-02:00,
+Soda Bar,North Park,"3615 El Cajon Boulevard, San Diego, CA 92104",,,,32.754966,-117.115417,way/31818807,bar,,,
+Station Tavern,North Park,"2204 Fern Street, San Diego, CA 92104",,,,32.728756,-117.129735,node/766274764,bar,,,
+Sundance Saloon and Pecs,North Park,"2046 University Avenue, San Diego, CA 92104",,,,32.748618,-117.142816,node/365317351,bar,http://www.pecsbar.com/,Su-Th 12:00-00:00; Fr-Sa 12:00-02:00,
+The Office,North Park,"3936 30th Street, San Diego, CA 92104",,,,32.749218,-117.130419,node/365317883,bar,http://theofficebarsd.com,Mo-Tu 19:00-02:00; We-Su 17:00-02:00,
+U31,North Park,"3112 University Avenue, San Diego, CA 92104",,,,32.748704,-117.127331,way/959161055,bar,,,
+Whistle Stop,North Park,"2236 Fern Street, San Diego, CA 92104",,,,32.729337,-117.12978,way/959149043,bar,,,
+Catalina Lounge,Ocean Beach,"2216 Catalina Boulevard, San Diego, CA 92107",,,,32.744062,-117.234744,node/5733104444,bar,,"Sa 12:00-02:00, Su 09:30-02:00, Mo-Fr 14:00-02:00",
+Cheswick’s West,Ocean Beach,"5040 Newport Avenue, San Diego, CA 92107",,,,32.74745,-117.251711,node/596192426,bar,,,
+JJ’s Sports Bar,Ocean Beach,"5049 Newport Avenue, San Diego, CA 92107",,,,32.747307,-117.252089,node/5732708126,pub,https://www.jjssportsbarandgrille.com/,,
+Kilowatt Brewing (Ocean Beach),Ocean Beach,"1875 Cable Street, San Diego, CA 92107",,,,32.745351,-117.249482,node/596650915,bar,,,"Renamed from ""Kilowatt Brewing"" (another location has the same name)"
+Long Story Irish Pub,Ocean Beach,"4204 Voltaire Street, San Diego, CA 92107",,,,32.744028,-117.234902,node/12103312335,bar,,,
+Mike Hess Brewing Tasting Room,Ocean Beach,"4895 Voltaire Street, San Diego, CA 92107",,,,32.750687,-117.244886,node/597092150,bar,,,
+Mother’s Saloon,Ocean Beach,"2228 Bacon Street, San Diego, CA 92107",,,,32.752616,-117.246378,node/365317232,bar,https://www.motherssaloon.com/,,
+Nova Easy Kombucha,Ocean Beach,"4845 Newport Avenue, San Diego, CA 92107",,,,32.745099,-117.248474,node/596629342,bar,,,
+Pizza Port,Ocean Beach,"1956 Bacon Street, San Diego, CA 92107",,,,32.747993,-117.250359,way/31841926,pub,http://www.pizzaport.com/,,
+The Reunion,Ocean Beach,"2205 Mendocino Boulevard, San Diego, CA 92107",,,,32.745162,-117.235534,node/365317186,bar,,,
+Tilted Stick,Ocean Beach,"4970 Voltaire Street, San Diego, CA 92107",,,,32.75181,-117.24599,node/365317784,bar,,,
+Winston's Beach Club,Ocean Beach,"1921 Bacon Street, San Diego, CA 92107",,,,32.747121,-117.250651,way/31844623,bar,,,
+Wonderland Ocean Pub,Ocean Beach,"5083 Santa Monica Avenue, San Diego, CA 92107",,,,32.748401,-117.252162,node/5737426603,pub,https://wonderlandob.com/,"Mo-Fr 11:00-24:00; Sa,Su 00:00-01:00,09:00-24:00",
+Club Montage,Old Town,"2030 Hancock Street, San Diego, CA 92110",,,,32.744532,-117.188111,node/365317938,bar,,,
+Coronado Brewing Company (Old Town),Old Town,"1205 Knoxville Street, San Diego, CA 92110",,,,32.771896,-117.204528,node/5190933821,pub,,,"Renamed from ""Coronado Brewing Company"" (another location has the same name)"
+Harland Brewing Co. - Bay Park,Old Town,"4112 Napier Street, San Diego, CA 92110",,,,32.782571,-117.206659,node/596253808,bar,https://harlandbeer.com/,Mo-Sa 12:00-21:00; Su-Su 12:00-19:00,
+High Dive Bar,Old Town,"1801 Morena Boulevard, San Diego, CA 92110",,,,32.779152,-117.207298,node/5529581722,bar,http://www.highdivesd.com/,"Mo 09:00-23:00; We,Th 09:00-24:00; Fr,Sa 09:00-01:00; Su 09:00-24:00",
+The Hole San Diego,Old Town,"2820 Lytton Street, San Diego, CA 92110",,,,32.743579,-117.21075,node/365318194,bar,https://www.theholesandiego.com/,,
+Hoppy Daze Tap House,Otay Mesa,"1280 Picador Boulevard, San Diego, CA 92154",,,,32.573881,-117.055326,node/8766582908,pub,,,
+Backyard Kitchen & Tap,Pacific Beach,"832 Garnet Ave, San Diego, CA 92109",,,,32.796929,-117.25471,node/550357667,bar,,,
+Coaster Saloon,Pacific Beach,"744 Ventura Place, San Diego, CA 92109",,,,32.772194,-117.251763,node/365317331,bar,https://www.thecoastersaloon.com/,Mo-Th 11:00-20:00; Fr 11:00-21:00; Sa 10:00-21:00; Su 10:00-20:00,
+Coconut Club,Pacific Beach,"3704 Mission Boulevard, San Diego, CA 92109",,,,32.782682,-117.25272,node/596068133,bar,,,
+PB Local,Pacific Beach,"809 Thomas Avenue, San Diego, CA 92109",,,,32.79362,-117.254097,node/596546670,bar,,,
+PB Shore Club,Pacific Beach,"4315 Ocean Boulevard, San Diego, CA 92109",,,,32.794186,-117.255802,node/596261552,bar,,,
+Rocky's Crown Pub,Pacific Beach,"3786 Ingraham Street, San Diego, CA 92109",,,,32.788592,-117.237609,node/1876624035,pub,https://www.rockyburgers.com/,,
+The Pennant,Pacific Beach,"2893 Mission Boulevard, San Diego, CA 92109",,,,32.765557,-117.251067,node/13571588429,bar,,Mo-Fr 12:00-02:00; Sa-Su 08:00-02:00,
+Good Bar,Point Loma,"1872 Rosecrans Street, San Diego, CA 92106",,,,32.730969,-117.22432,node/365317923,bar,https://goodbarsd.com,Mo-Sa 12:00-01:00; Su 09:30-01:00,
+Harbor Town Pub,Point Loma,"1125 Rosecrans Street, San Diego, CA 92106",,,,32.721604,-117.231449,node/9288559693,pub,https://www.harbortownpub.com/,,
+Poway's Irish Pub,Poway,"13314 Poway Road, Poway, CA 92064",,,,32.956756,-117.042134,way/544658202,pub,https://www.powaysirishpub.com,,
+The Olde Carriage Tavern,Poway,"12821 Poway Road, Poway, CA 92064",,,,32.956006,-117.053076,node/6222359919,bar,,"Mo-Fr 12:00-00:00, Sa 14:00-00:00, Su 10:00-00:00",
+Knotty Barrel,Rancho Penasquitos,"13211 Black Mountain Road, San Diego, CA 92129",,,,32.957806,-117.126241,node/12653491375,pub,,,
+Lahaina Beach House,Rancho Penasquitos,"4210 Unit A Oliver Court, San Diego, CA 92129",,,,32.791773,-117.255058,node/7027984486,bar,,,
+Pitchers Sports Bar,Rancho Penasquitos,"9920 Carmel Mountain Road, San Diego, CA 92129",,,,32.960976,-117.113966,node/596578034,bar,http://pitcherssandiego.com/,,
+The Deli Stop,Rancho Penasquitos,"13173 Black Mountain Road, San Diego, CA 92129",,,,32.956775,-117.126289,node/3660082806,pub,,Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 10:00-22:00; Su 10:00-21:00,
+Navajo Live,San Carlos,"8515 Navajo Road, San Diego, CA 92119",,,,32.802632,-117.013184,node/365317833,bar,https://www.navajolive.com/,Su-Th 12:00-24:00; Fr-Sa 12:00-02:00,
+South Bay Tap House,San Ysidro,"2004 Dairy Mart Road, San Ysidro, CA 92173",,,,32.561458,-117.063283,node/8039053560,bar,,Mo-Su 15:00-22:00,"Address says ""San Ysidro"", which is outside San Diego, but the map pin is in the San Diego area — check the address"
+Deano's Pub East,Santee,"11541 Woodside Avenue, Santee, CA 92071",,,,32.85279,-116.948241,node/12456225880,bar,,12:00-24:00,
+Full Circle Saloon,Santee,"8528 Magnolia Ave, Santee, CA 92071",,,,32.830536,-116.963677,node/6240730849,bar,,,
+Veterans of Foriegn Wars Post 9327,Santee,"8516 North Magnolia Avenue, Santee, CA 92071",,,,32.830109,-116.963775,node/6240730843,bar,,,
+Quantum Brewing,Serra Mesa,"5375 Kearny Villa Road, San Diego, CA 92123",,,,32.830658,-117.139271,node/7709004440,bar,https://www.quantumbrewingsd.com/,,
+Cutwater,Sorrento Valley,"9750 Distribution Avenue, San Diego, CA 92121",,,,32.884558,-117.163283,node/14111612005,pub,https://www.cutwaterspirits.com/,,
+Gravity Heights,Sorrento Valley,"9920 Pacific Heights Boulevard, San Diego, CA 92121",,,,32.900693,-117.191305,node/13712955585,pub,https://www.gravityheights.com/sorrento-mesa,,
+De Oro Mine Co.,Spring Valley,"9924 Campo Road, Spring Valley, CA 91977",,,,32.748249,-116.982424,way/959687893,bar,,,
+Joycee'S Cocktails,Spring Valley,"1025 Elkelton Boulevard, Spring Valley, CA 91977",,,,32.71325,-117.016771,node/365317665,bar,,,
+La Barrita Bar,Spring Valley,"546 Grand Avenue, Spring Valley, CA 91977",,,,32.707289,-116.997977,node/597073028,bar,https://www.labarritabar.com,Th-Sa 19:00-02:00,
+Mike's Cocktails,Spring Valley,"629 Sweetwater Road, Spring Valley, CA 91977",,,,32.708478,-117.009551,node/365317212,bar,,Mo-Fr 10:00-24:00; Sa 08:00-02:00; Su 08:00-24:00,
+Spring Valley Inn,Spring Valley,"9034 Campo Road, Spring Valley, CA 91977",,,,32.751838,-117.002098,node/365317921,bar,,,
+The Bancroft Bar,Spring Valley,"9143 Campo Road, Spring Valley, CA 91977",,,,32.750795,-117.000197,way/1242210289,bar,,,
+Raised by Wolves,University City,"4301 La Jolla Village Drive, San Diego, CA 92122",,,,32.872082,-117.212841,node/12838470251,bar,https://raisedxwolves.com/,"Su-We 11:30-23:00, Th 11:30-24:00, Fr-Sa 11:30-01:00",
+3 Day Suit Broker,Kearny Mesa / Linda Vista,"8009 Balboa Avenue, San Diego, CA 92111",,,,32.82128,-117.150707,node/365317364,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Aero Club,Hillcrest,"3365 India Street, San Diego, CA 92103",,,,32.738095,-117.176481,node/365317668,bar,,,Address looked up from map location (about 16 m away) — double-check it
+Agave Bar and Grill,Downtown / Gaslamp,"333 West Harbor Drive, San Diego, CA 92101",,,,32.70816,-117.165319,way/497460003,bar,,Mo-Su 11:00-21:00,Address looked up from map location (about 46 m away) — double-check it
+Airport Lounge,Downtown / Gaslamp,"2400 India Street, San Diego, CA 92101",,,,32.729477,-117.170952,node/365318020,bar,,,Address looked up from map location (about 12 m away) — double-check it
+Ale House,Pacific Beach,"721 Grand Avenue, San Diego, CA 92109",,,,32.794317,-117.255402,node/7124741385,bar,,,Address looked up from map location (about 15 m away) — double-check it
+Ale Tales Taproom,Downtown / Gaslamp,"1527 J Street, San Diego, CA 92101",,,,32.709608,-117.149981,node/8200422546,bar,,,Address looked up from map location (about 47 m away) — double-check it
+American Junkie,Downtown / Gaslamp,"644 5th Avenue, San Diego, CA 92101",,,,32.7121,-117.160314,node/5211691722,bar,,,Address looked up from map location (about 12 m away) — double-check it
+Amplified Ale Works,Pacific Beach,"4150 Mission Boulevard, San Diego, CA 92109",,,,32.79104,-117.254332,node/5211691721,bar,,,Address looked up from map location (about 1 m away) — double-check it
+Arizona Cafe,Ocean Beach,"1925 Bacon Street, San Diego, CA 92107",,,,32.747309,-117.250533,node/365317348,bar,,,"Address confirmed by hand on Google Maps (open, not closed)"
+Balboa's Tap House,Clairemont,"4417 Genesee Avenue, San Diego, CA 92117",,,,32.824098,-117.183401,node/1499578385,pub,,,Address looked up from map location (about 16 m away) — double-check it
+Ball Three,Chula Vista,"683 Broadway, Chula Vista, CA 91910",,,,32.624882,-117.086676,node/365317551,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Bar Kamon,Downtown / Gaslamp,"655 14th Street, San Diego, CA 92101",,,,32.711774,-117.152132,node/12091210759,bar,,,Address looked up from map location (about 58 m away) — double-check it
+Bavarian Inn,Chula Vista,"1402 Broadway, Chula Vista, CA 91911",,,,32.601417,-117.078872,node/365318148,bar,,,Address looked up from map location (about 6 m away) — double-check it
+Beachcomber Bar,Pacific Beach,"808 San Gabriel Place, San Diego, CA 92109",,,,32.765697,-117.251001,node/365317508,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Beer Company,Downtown / Gaslamp,"1003 6th Avenue, San Diego, CA 92101",,,,32.715894,-117.159035,node/4978438221,bar,,,Address looked up from map location (about 10 m away) — double-check it
+Belching Beaver Tasting Room (Ocean Beach),Ocean Beach,"4830 Newport Avenue, San Diego, CA 92107",,,,32.745156,-117.24803,node/6582825405,pub,,,"Address looked up from map location (about 23 m away) — double-check it; Renamed from ""Belching Beaver Tasting Room"" (another location has the same name)"
+Blue Agave,Allied Gardens / Del Cerro,"6628 Mission Gorge Road, San Diego, CA 92120",,,,32.793297,-117.098209,node/365317687,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Blue Haven,Chula Vista,"618 E Street, Chula Vista, CA 91910",,,,32.640407,-117.094043,node/365317898,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Board & Brew,Chula Vista,"1610 Millenia Avenue, Chula Vista, CA 91915",,,,32.62043,-116.967686,node/9311638245,pub,,,Address looked up from map location (about 36 m away) — double-check it
+Body Shop,Old Town,"3776 Riley Street, San Diego, CA 92110",,,,32.754103,-117.205669,node/365317756,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Bonitas Bar and Grill,El Cajon,"461 El Cajon Boulevard, El Cajon, CA 92020",,,,32.79031,-116.971752,node/365317457,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Boochcraft,Del Mar,"12841 El Camino Real, San Diego, CA 92014",,,,32.949786,-117.233871,node/12146940539,pub,,,Address looked up from map location (about 12 m away) — double-check it
+Bottlecraft,North Park,"3001 University Avenue, San Diego, CA 92104",,,,32.748278,-117.129775,node/6313226246,bar,,,Address looked up from map location (about 6 m away) — double-check it
+Break Point,Pacific Beach,"939 Garnet Avenue, San Diego, CA 92109",,,,32.796928,-117.252628,node/365317547,bar,,,Address looked up from map location (about 9 m away) — double-check it
+Bullpen,Imperial Beach,"700 Silver Strand Boulevard, Imperial Beach, CA 91932",,,,32.584633,-117.1176,node/365317277,bar,,,Address looked up from map location (about 2 m away) — double-check it
+Cabo Cantina,Pacific Beach,"1052 Garnet Avenue, San Diego, CA 92109",,,,32.797813,-117.250832,node/12077153664,bar,,,Address looked up from map location (about 9 m away) — double-check it
+Cabo Wabo Bar and Grill,National City,"831 East 8th Street, National City, CA 91950",,,,32.678576,-117.098274,node/365318210,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Cafe Estela,National City,"1524 McKinley Avenue, National City, CA 91950",,,,32.667271,-117.111776,node/365317512,bar,,,Address looked up from map location (about 0 m away) — double-check it
+California Wild Ales,Ocean Beach,"4896 Newport Avenue, San Diego, CA 92017",,,,32.745852,-117.249124,node/6582825413,pub,,,Neighborhood guessed from nearby bars (5 of 5 are in Ocean Beach) — check it
+Calypso Cocktails,El Cajon,"975 Greenfield Drive, El Cajon, CA 92021",,,,32.813016,-116.948451,node/365318208,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Caribe Night Club,Sunnyside,"5136 Bonita Road, Bonita, CA 91902",,,,32.670955,-117.020714,node/461502201,bar,,,Address looked up from map location (about 11 m away) — double-check it
+Cass Street Bar and Grill,Pacific Beach,"4620 Cass Street, San Diego, CA 92109",,,,32.798677,-117.252401,node/365317282,bar,,,Address looked up from map location (about 15 m away) — double-check it
+Champs Lounge,Clairemont,"3060 Clairemont Drive, San Diego, CA 92117",,,,32.795922,-117.193919,node/365317521,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Channel 2 Sports Bar,Serra Mesa,"3223 Greyling Drive, San Diego, CA 92123",,,,32.801963,-117.140524,node/14062475289,bar,,,Address looked up from map location (about 80 m away) — double-check it
+Cheers,Normal Heights,"1839 Adams Avenue, San Diego, CA 92116",,,,32.76234,-117.145587,node/365317927,bar,,,Address looked up from map location (about 7 m away) — double-check it
+Chico Club,Mesa Colony,"7366 El Cajon Boulevard, La Mesa, CA 92112",,,,32.769136,-117.038808,node/365317631,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Cielo Rooftop,Downtown / Gaslamp,"716 6th Avenue, San Diego, CA 92101",,,,32.712839,-117.159423,node/12090694124,bar,,,Address looked up from map location (about 11 m away) — double-check it
+Cigar Cave,Hillcrest,"3864 5th Avenue, San Diego, CA 92193",,,,32.747902,-117.160878,node/11406758866,bar,,,Address looked up from map location (about 14 m away) — double-check it
+City Heights Yacht Club,North Park,"3741 Wilson Avenue, San Diego, CA 92104",,,,32.746727,-117.11638,node/5402542011,nightclub,,,Address looked up from map location (about 11 m away) — double-check it
+Cj Lounge,Hillcrest,"222 West Washington Street, San Diego, CA 92103",,,,32.750103,-117.165507,node/365318086,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Club Iguana,Santee,"9311 Mission Gorge Road, Santee, CA 92071",,,,32.838015,-116.994785,node/365317160,bar,,,Address looked up from map location (about 6 m away) — double-check it
+Club Marina,Point Loma,"2918 Dickens Street, San Diego, CA 92106",,,,32.723373,-117.22905,node/778606827,pub,,,Address looked up from map location (about 29 m away) — double-check it
+Coin Toss,Chula Vista,"310 Broadway, Chula Vista, CA 91910",,,,32.63706,-117.092533,node/365317641,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Conways Irish Pub,Rancho Bernardo,"11040 Rancho Carmel Drive, San Diego, CA 92128",,,,32.977492,-117.082768,node/365317370,bar,,,Address looked up from map location (about 9 m away) — double-check it
+Counterpoint,Golden Hill,"840 25th Street, San Diego, CA 92102",,,,32.714392,-117.140469,node/1778306929,pub,,,Address looked up from map location (about 11 m away) — double-check it
+Cozy Corner,National City,"2536 Granger Avenue, National City, CA 91950",,,,32.668108,-117.072345,node/365317167,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Dannys Palm Bar and Grill,Coronado,"965 Orange Avenue, Coronado, CA 92118",,,,32.686018,-117.179329,node/365317713,bar,,,Address looked up from map location (about 3 m away) — double-check it
+Daves Tavern,Pacific Beach,"2263 Garnet Avenue, San Diego, CA 92109",,,,32.802315,-117.228265,node/365317221,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Desi N Friends,Midway District,"2734 Lytton Street, San Diego, CA 92147",,,,32.742937,-117.209973,node/365318182,bar,,,Address looked up from map location (about 10 m away) — double-check it
+Diamond Jims,Chula Vista,"771 3rd Avenue, Chula Vista, CA 91911",,,,32.625251,-117.073256,node/365317880,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Dirty Birds,Pacific Beach,"4658 Mission Boulevard, San Diego, CA 92109",,,,32.798721,-117.256314,node/12083481737,bar,,,Address looked up from map location (about 13 m away) — double-check it
+Dobsons Bar and Restaurant,Downtown / Gaslamp,"936 Broadway Circle, San Diego, CA 92101",,,,32.715268,-117.163057,node/365317836,bar,,,Address looked up from map location (about 13 m away) — double-check it
+Dumonts,El Cajon,"455 El Cajon Boulevard, El Cajon, CA 92020",,,,32.790378,-116.971687,node/365317491,bar,,,Address looked up from map location (about 0 m away) — double-check it
+El Agave Tequileria,Old Town,"3990 Old Town Avenue, San Diego, CA 92110",,,,32.749625,-117.192213,node/365317809,bar,,,Address looked up from map location (about 34 m away) — double-check it
+El Cajon Grand Cocktail Lounge,El Cajon,"423 East Main Street, El Cajon, CA 92020",,,,32.794641,-116.956875,node/365317478,bar,,,Address looked up from map location (about 0 m away) — double-check it
+El Dorado,Downtown / Gaslamp,"1028 Broadway, Chula Vista, CA 92101",,,,32.715863,-117.155064,node/4272496829,bar,,,Address looked up from map location (about 9 m away) — double-check it
+El Peladito,Chula Vista,"2160 Birch Road, Chula Vista, CA 91915",,,,32.621337,-116.961446,node/4243844327,bar,,,Address looked up from map location (about 27 m away) — double-check it
+El Prez,Pacific Beach,"717 Reed Avenue, San Diego, CA 92109",,,,32.792521,-117.254766,node/7124730386,bar,,,Address looked up from map location (about 34 m away) — double-check it
+El Uno Bar,North Park,"3434 University Avenue, San Diego, CA 92104",,,,32.749906,-117.119802,node/365317596,bar,,,Address looked up from map location (about 12 m away) — double-check it
+Elbo Rest,National City,"309 Highland Avenue, National City, CA 91950",,,,32.682277,-117.099798,node/365318067,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Eppig Biergarten,Point Loma,,,,,32.722637,-117.227574,node/9368898117,biergarten,,,No street address in OpenStreetMap — please add it; Address lookup: no house number found near the map pin — please add the address by hand; Neighborhood guessed from nearby bars (4 of 4 are in Point Loma) — check it
+Ettas Place,College Area,"6191 University Avenue, San Diego, CA 92115",,,,32.752968,-117.062348,node/365317381,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Fall Brewing Company,Normal Heights,"4534 30th Street, San Diego, CA 92116",,,,32.760033,-117.13042,node/12460348826,bar,,,Address looked up from map location (about 21 m away) — double-check it
+False Idol,Downtown / Gaslamp,"1455 Kettner Boulevard, San Diego, CA 92101",,,,32.720721,-117.168871,node/12089777959,bar,,,Address looked up from map location (about 54 m away) — double-check it
+Fiesta Cantina,Hillcrest,"142 University Avenue, San Diego, CA 92103",,,,32.748361,-117.162888,node/1974497762,bar,,,Address looked up from map location (about 20 m away) — double-check it
+Filling Station Pub and Grill,Mira Mesa,"9510 Miramar Road, San Diego, CA 92126",,,,32.894537,-117.122961,node/365317770,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Formosa Club,Chula Vista,"838 Broadway, Chula Vista, CA 91911",,,,32.619161,-117.085279,node/365317285,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Gallopin In,National City,"2315 Highland Avenue, National City, CA 91950",,,,32.664882,-117.093213,node/365318130,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Garage Kitchen & Bar,Downtown / Gaslamp,"401 G Street, San Diego, CA 92101",,,,32.712207,-117.160881,node/11060509643,bar,,,Address looked up from map location (about 23 m away) — double-check it
+George’s Bar,La Jolla,"1250 Prospect Street, San Diego, CA 92037",,,,32.849459,-117.271837,node/5751091492,bar,,,Address looked up from map location (about 8 m away) — double-check it
+Georges Saloon,Santee,"9179 Mission Gorge Road, Santee, CA 92071",,,,32.837533,-116.998264,node/365317293,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Gilly's,North Park,"2304 El Cajon Boulevard, San Diego, CA 92104",,,,32.755525,-117.139835,node/365317866,bar,,,Address looked up from map location (about 6 m away) — double-check it
+Great Wall Express,College Area,"4710 Art Street, San Diego, CA 92115",,,,32.764303,-117.060806,node/365318116,bar,,,Address looked up from map location (about 69 m away) — double-check it
+Hamilton's Tavern,Golden Hill,"1521 30th Street, San Diego, CA",,,,32.721758,-117.13007,node/965699425,bar,,,Address has no ZIP — please add it; Neighborhood guessed from nearby bars (3 of 5 are in Golden Hill) — check it
+Hard Rock Hotel - 207 Lobby Bar,Downtown / Gaslamp,"207 5th Avenue, San Diego, CA",,,,32.707493,-117.159978,node/596141717,nightclub,https://www.hardrockhotelsd.com/,,Address has no ZIP — please add it; Neighborhood guessed from nearby bars (5 of 5 are in Downtown / Gaslamp) — check it
+Hearth House,La Mesa,"5505 Jackson Drive, San Diego, CA",,,,32.779081,-117.018113,node/365318129,bar,,,Address has no ZIP — please add it; Neighborhood guessed from nearby bars (5 of 5 are in La Mesa) — check it
+Hi-C-Era,Santee,"11535 Woodside Avenue, Santee, CA 92022",,,,32.851643,-116.948077,node/365318142,bar,,,Address looked up from map location (about 12 m away) — double-check it
+Hoffer's Cigar Bar,La Mesa,"8278 La Mesa Boulevard, La Mesa, CA 91941",,,,32.765102,-117.019461,node/566470081,bar,,,Address looked up from map location (about 5 m away) — double-check it
+House Of Draught No 2,La Mesa,"9160 Fletcher Parkway, La Mesa, CA 91942",,,,32.794037,-117.002898,node/365317179,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Jaguar Paw,Barrio Logan,"2185 1/2 Logan Avenue, San Diego, CA",,,,32.698085,-117.139646,node/13298749818,bar,https://jaguarpawsd.com,"Mo,Su off; Tu-Th 17:00-23:00; Fr-Sa 17:00-24:00","Address has no ZIP — please add it; Neighborhood guessed from nearby bars (2 of 2 are in Barrio Logan) — WEAK guess, please check"
+Jimmy Os,,,,,,32.959388,-117.265665,node/365318231,bar,,,No street address in OpenStreetMap — please add it; Address lookup: no house number found near the map pin — please add the address by hand; Neighborhood unknown (no other bar within 1.5 km) — please add it
+Johnny Bs,La Mesa,"8393 La Mesa Boulevard, La Mesa, CA 91941",,,,32.765646,-117.016922,node/365317731,bar,,,Address looked up from map location (about 7 m away) — double-check it
+Johnny WAHOO! Golf Bar,Downtown / Gaslamp,"543 5th Avenue, San Diego, CA 92101",,,,32.710865,-117.159944,node/11060509646,bar,,,Address looked up from map location (about 13 m away) — double-check it
+Joshways Barbeque,Chula Vista,"281 Broadway, Chula Vista, CA 91910",,,,32.638622,-117.092087,node/365317699,bar,,,Address looked up from map location (about 0 m away) — double-check it
+JP's Pub,Tierrasanta,"10460 Clairemont Mesa Boulevard, San Diego, CA 92124",,,,32.830149,-117.104613,node/3732382579,pub,,,Address looked up from map location (about 68 m away) — double-check it
+Kansas City Barbeque,Golden Hill,"620 Market Street, San Diego, CA 92102",,,,32.711644,-117.168609,node/365317616,bar,,,Address looked up from map location (about 17 m away) — double-check it
+Karl Strauss Brewing,Sorrento Valley,,,,,32.896537,-117.201794,way/131923861,pub,,"Su-Th 11:00-21:00; Fr,Sa 11:00-22:00","No street address in OpenStreetMap — please add it; Address lookup: no house number found near the map pin — please add the address by hand; Neighborhood guessed from nearby bars (1 of 1 are in Sorrento Valley) — WEAK guess, please check"
+Kava Lounge,Downtown / Gaslamp,"2814 Kettner Boulevard, San Diego, CA 92101",,,,32.732909,-117.173522,node/365317841,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Kellys Pub,Old Town,"2222 San Diego Avenue, San Diego, CA 92110",,,,32.747829,-117.191049,node/365318102,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Kensington Brewing Company,Normal Heights,"4067 Adams Avenue, San Diego, CA",,,,32.763088,-117.107591,node/6970728340,bar,,,Address has no ZIP — please add it; Neighborhood guessed from nearby bars (4 of 5 are in Normal Heights) — check it
+La Vuelta Club,Otay Mesa,"762 Hollister Street, San Diego, CA 92154",,,,32.582612,-117.08449,node/365318026,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Lancers Cocktail Lounge,Normal Heights,"4605 Adams Avenue, San Diego, CA 92116",,,,32.762331,-117.14611,node/365317944,bar,,,Address looked up from map location (about 6 m away) — double-check it
+Last Call,College Area,"4981 El Cajon Boulevard, San Diego, CA 92115",,,,32.756461,-117.087256,node/365317838,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Lip's Drag Dining,North Park,"3036 El Cajon Boulevard, San Diego, CA 92104",,,,32.755579,-117.129336,node/966307869,bar,,,Address looked up from map location (about 18 m away) — double-check it
+Little Vienna,Imperial Beach,"550 Silver Strand Boulevard, Imperial Beach, CA 91932",,,,32.585386,-117.118997,node/365317931,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Live Wire,North Park,"4237 Alabama Street, San Diego, CA 92104",,,,32.755048,-117.142386,node/5733123577,bar,,,Address looked up from map location (about 20 m away) — double-check it
+longball cocktail,Hillcrest,"4026 #a hawk st, San Diego, CA",,,,32.750392,-117.172533,node/7641380888,bar,https://drinklongball.com,,Address has no ZIP — please add it; Neighborhood guessed from nearby bars (5 of 5 are in Hillcrest) — check it
+Luckyz Sports Pub,El Cajon,"1335 Broadway, El Cajon, CA 92021",,,,32.807392,-116.934493,node/365318009,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Lucys,Ocean Beach,"2216 Cable Street, San Diego, CA 92107",,,,32.751171,-117.244903,node/365317287,bar,,,Address looked up from map location (about 12 m away) — double-check it
+Manhattan Cocktail Lounge,Chula Vista,"400 Broadway, Chula Vista, CA 91910",,,,32.634132,-117.091086,node/365318099,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Mannys Cocktail Lounge,La Mesa,"8743 Broadway, La Mesa, CA 91941",,,,32.75126,-117.012229,node/365318156,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Mavericks Beach Club,Pacific Beach,"860 Garnet Ave, San Diego, CA",,,,32.796988,-117.254555,node/12071725618,bar,https://www.maverickssd.com/,,Address has no ZIP — please add it; Neighborhood guessed from nearby bars (5 of 5 are in Pacific Beach) — check it
+Mickies Suds Room,Chula Vista,"220 Palm Avenue, Chula Vista, CA 91911",,,,32.592623,-117.046993,node/365317657,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Mike Hess Brewing - Seaport Village Taphouse,Downtown / Gaslamp,,,,,32.708796,-117.168781,node/11474726471,bar,,,No street address in OpenStreetMap — please add it; Address lookup: no house number found near the map pin — please add the address by hand; Neighborhood guessed from nearby bars (4 of 5 are in Downtown / Gaslamp) — check it
+Miller's Field,Pacific Beach,"4465 Mission Boulevard, San Diego, CA 92109",,,,32.795999,-117.255108,node/555821507,pub,,,Address looked up from map location (about 7 m away) — double-check it
+Minx Show Girls,North Park,"3596 University Avenue, San Diego, CA 92104",,,,32.750004,-117.115945,node/365317900,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Mjs Bar and Grill,Chula Vista,"1445 3rd Avenue, Chula Vista, CA 91911",,,,32.602143,-117.064029,node/365317494,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Monkey Bar,Mission Valley,,,,,32.763146,-117.167995,way/1195284870,bar,,,"No street address in OpenStreetMap — please add it; Address lookup: no house number found near the map pin — please add the address by hand; Neighborhood guessed from nearby bars (1 of 2 are in Mission Valley) — WEAK guess, please check"
+Monty's Den,College Area,"149 Aztec Center, San Diego, CA 92182",,,,32.773775,-117.069171,node/3416364563,pub,,Mo-Su 10:00-22:00,Neighborhood guessed from nearby bars (3 of 3 are in College Area) — check it
+Moonshine Beach,Pacific Beach,"1175 Garnet Avenue, San Diego, CA 92109",,,,32.797989,-117.248379,node/685710405,bar,,,Address looked up from map location (about 11 m away) — double-check it
+Morena Club,Old Town,"1315 Morena Boulevard, San Diego, CA 92110",,,,32.772083,-117.201836,node/365318257,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Mr Gs Tavern,La Mesa,"7079 University Avenue, La Mesa, CA 91941",,,,32.754535,-117.044594,node/365317633,bar,,,Address looked up from map location (about 0 m away) — double-check it
+New York West,Downtown / Gaslamp,"601 Pacific Highway, San Diego, CA 92101",,,,32.711703,-117.170247,way/1526282805,bar,,,Address looked up from map location (about 46 m away) — double-check it
+Nite Owl West,Pacific Beach,"2772 Garnet Avenue, San Diego, CA 92109",,,,32.806214,-117.219744,node/365318061,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Norms Cocktails,La Mesa,"7403 El Cajon Boulevard, La Mesa, CA 91941",,,,32.76818,-117.037217,node/365317644,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Nouvelle Latin Cuisine,Downtown / Gaslamp,"655 5th Avenue, San Diego, CA 92101",,,,32.712276,-117.159854,node/365317805,bar,,,Address looked up from map location (about 2 m away) — double-check it
+Novo Brazil Brewing,Chula Vista,,,,,32.623393,-116.967126,node/9301890188,pub,,,"No street address in OpenStreetMap — please add it; Address lookup: no house number found near the map pin — please add the address by hand; Neighborhood guessed from nearby bars (2 of 2 are in Chula Vista) — WEAK guess, please check"
+Number One Fifth Avenue,Hillcrest,"3841 5th Avenue, San Diego, CA 92103",,,,32.747799,-117.160138,node/365318264,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Oasis Pool Bar,Point Loma,"2303 Shelter Island Drive, San Diego, CA 92106",,,,32.717527,-117.22388,way/1541139219,bar,,12:00-20:00,Address looked up from map location (about 35 m away) — double-check it
+Oconnells Sports Lounge,Old Town,"1314 Morena Boulevard, San Diego, CA 92110",,,,32.771946,-117.202373,node/365318241,bar,,,Address looked up from map location (about 4 m away) — double-check it
+Old Town Saloon,Old Town,"2476 San Diego Avenue, San Diego, CA 92110",,,,32.75255,-117.194818,node/365317764,bar,,,Address looked up from map location (about 35 m away) — double-check it
+One Door North,North Park,"3422 30th Street, San Diego, CA 92104",,,,32.741554,-117.130366,node/365317593,bar,,,Address looked up from map location (about 0 m away) — double-check it
+P B Pub,Pacific Beach,"4463 Gresham Street, San Diego, CA 92109",,,,32.798452,-117.24416,node/365317975,bar,,,Address looked up from map location (about 1 m away) — double-check it
+Pacific Shores,Ocean Beach,"4925 Newport Avenue, San Diego, CA 92107",,,,32.746027,-117.249966,node/365317334,bar,,,Address looked up from map location (about 12 m away) — double-check it
+Padre Gold,Kearny Mesa / Linda Vista,"7250 Hyatt Street, San Diego, CA 92111",,,,32.790968,-117.165902,node/365317628,bar,,,Address looked up from map location (about 23 m away) — double-check it
+Pariah Brewing Company,North Park,"3052 El Cajon Boulevard, San Diego, CA 92104",,,,32.755722,-117.128751,node/6313226248,bar,,,Address looked up from map location (about 2 m away) — double-check it
+Parkys,La Mesa,"6101 Lake Murray Boulevard, La Mesa, CA 91942",,,,32.790007,-117.020338,node/365317155,bar,,,Address looked up from map location (about 0 m away) — double-check it
+PB Avenue,Pacific Beach,"1058 Garnet Avenue, San Diego, CA 92109",,,,32.797945,-117.250658,node/365317621,bar,,,Address looked up from map location (about 2 m away) — double-check it
+Peter Ds,Clairemont,"5149 Clairemont Mesa Boulevard, San Diego, CA 92117",,,,32.833818,-117.17977,node/365317848,bar,,,Address looked up from map location (about 11 m away) — double-check it
+Petes Cocktails,Logan Heights,"3600 Main Street, San Diego, CA 92136",,,,32.686804,-117.116611,node/365317935,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Petes Place,La Mesa,"8330 La Mesa Boulevard, La Mesa, CA 91941",,,,32.765412,-117.0185,node/365317142,bar,,,Address looked up from map location (about 7 m away) — double-check it
+Pit Stop Sports Bar,Carriage Heights,"12813 Poway Road, Poway, CA 92064",,,,32.956131,-117.053061,node/365317895,bar,,,Address looked up from map location (about 9 m away) — double-check it
+Plum Crazy Saloon,National City,"2511 Sweetwater Road, National City, CA 91950",,,,32.660285,-117.071855,node/365317145,bar,,,Address looked up from map location (about 5 m away) — double-check it
+Polite Provisions,Normal Heights,"4696 30th Street, San Diego, CA 92116",,,,32.762737,-117.130386,node/365318267,bar,,,Address looked up from map location (about 11 m away) — double-check it
+Princess Pub and Grille,Downtown / Gaslamp,,,,,32.722831,-117.168104,node/365317205,pub,,,No street address in OpenStreetMap — please add it; Address lookup: no house number found near the map pin — please add the address by hand; Neighborhood guessed from nearby bars (5 of 5 are in Downtown / Gaslamp) — check it
+Protector Brewery,Downtown / Gaslamp,"901 Bayfront Court, San Diego, CA 92101",,,,32.716368,-117.172269,node/12324826490,pub,,,Address looked up from map location (about 40 m away) — double-check it
+Pure Project (Hillcrest),Hillcrest,"2840 5th Avenue, San Diego, CA 92103",,,,32.735354,-117.16016,node/6923607674,bar,,,"Address looked up from map location (about 37 m away) — double-check it; Renamed from ""Pure Project"" (another location has the same name)"
+Pure Project (Sorrento Valley),Sorrento Valley,"9040 Kenamar Drive, San Diego, CA 92121",,,,32.88671,-117.157058,node/13424738063,bar,,,"Address looked up from map location (about 49 m away) — double-check it; Renamed from ""Pure Project"" (another location has the same name)"
+Pushkin Lounge & Bar,Downtown / Gaslamp,"531 F Street, Chula Vista, CA 92101",,,,32.713345,-117.159393,node/12090694127,bar,,,Address looked up from map location (about 16 m away) — double-check it
+Quinn's Ale House,Downtown / Gaslamp,"1380 Harbor Island Drive, San Diego, CA 92101",,,,32.727215,-117.197963,node/3788862245,pub,,,Address looked up from map location (about 39 m away) — double-check it
+Rainbow Bar and Grill,City Heights,"4286 University Avenue, San Diego, CA 92105",,,,32.74981,-117.102398,node/365318023,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Recognize Cocktails,College Area,"4744 El Cajon Boulevard, San Diego, CA 92115",,,,32.756286,-117.092418,node/365317571,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Redwing Bar and Grill,North Park,"4010 30th Street, San Diego, CA 92104",,,,32.750665,-117.130509,node/365317148,bar,,,Address looked up from map location (about 1 m away) — double-check it
+Rhythm Lounge,Old Town,"3048 Midway Drive, San Diego, CA 92110",,,,32.75038,-117.20693,node/365318211,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Rip Current,North Park,"4101 30th Street, San Diego, CA 92104",,,,32.752375,-117.129883,node/7262247985,bar,,,Address looked up from map location (about 7 m away) — double-check it
+Rough Draft Brewing Company,Del Mar,"12925 El Camino Real, San Diego, CA",,,,32.949746,-117.23388,node/8870930724,bar,,,"Address has no ZIP — please add it; Neighborhood guessed from nearby bars (2 of 2 are in Del Mar) — WEAK guess, please check"
+Round Table Cocktail Lounge,City Heights,"1723 Euclid Avenue, San Diego, CA 92105",,,,32.722926,-117.083565,node/365317202,bar,,,Address looked up from map location (about 0 m away) — double-check it
+San Diego Eagle,North Park,"3030 North Park Way, San Diego, CA 92104",,,,32.747517,-117.1287,node/365317499,bar,,,Address looked up from map location (about 61 m away) — double-check it
+Sandbar Sports Grill,Pacific Beach,"718 Ventura Place, San Diego, CA 92109",,,,32.772198,-117.252406,node/365318260,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Second Wind,El Cajon,"8400 North Magnolia Avenue, El Cajon, CA 92020",,,,32.828561,-116.964151,node/365317812,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Serpentine Cidery,Mira Mesa,"8665 Miralani Drive, San Diego, CA 92126",,,,32.895359,-117.137119,node/4406354190,bar,,,Address looked up from map location (about 11 m away) — double-check it
+Shakespeare's Pub and Grille,Hillcrest,"3717 India Street, San Diego, CA 92103",,,,32.742621,-117.180386,node/530766675,pub,,,Address looked up from map location (about 8 m away) — double-check it
+Shooters Cocktails,Spring Valley,"10761 Jamacha Boulevard, Spring Valley, CA 91978",,,,32.729019,-116.961747,node/365317230,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Silver Fox,Pacific Beach,"1833 Garnet Avenue, San Diego, CA 92109",,,,32.800521,-117.236303,node/365317555,bar,,,Address looked up from map location (about 2 m away) — double-check it
+Silver Spigot,Old Town,"2221 Morena Boulevard, San Diego, CA 92110",,,,32.785243,-117.206182,node/365317629,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Single Fin,Pacific Beach,"3842 Mission Boulevard, San Diego, CA 92109",,,,32.785608,-117.25335,node/6407792987,pub,,,Address looked up from map location (about 9 m away) — double-check it
+Six Degrees,Hillcrest,"3167 India Street, San Diego, CA 92103",,,,32.736514,-117.17493,node/365317742,bar,,,Address looked up from map location (about 2 m away) — double-check it
+Slip Inn,North Park,"4050 30th Street, San Diego, CA 92104",,,,32.751279,-117.130511,node/365317164,bar,,,Address looked up from map location (about 1 m away) — double-check it
+Small Bar,Mission Valley,"4628 Park Boulevard, San Diego, CA 92163",,,,32.761534,-117.146447,node/6311891692,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Society,Pacific Beach,"1051 Garnet Avenue, San Diego, CA 92109",,,,32.797459,-117.250636,node/12080395432,bar,,,Address looked up from map location (about 6 m away) — double-check it
+Soma,Old Town,"3434 Kurtz Street, San Diego, CA 92110",,,,32.754602,-117.20885,node/5529573321,nightclub,,,Address looked up from map location (about 102 m away) — double-check it
+South Bay Lounge,South San Diego,"1669 Palm Avenue, San Diego, CA 92032",,,,32.583571,-117.09754,way/31804125,bar,,,Address looked up from map location (about 20 m away) — double-check it
+Stadium Club,Allied Gardens / Del Cerro,"6061 Fairmount Avenue, San Diego, CA 92120",,,,32.784633,-117.101201,node/365318244,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Stage Room at the Pub,,,,,,32.877046,-117.239463,way/99148767,pub,,,No street address in OpenStreetMap — please add it; Address lookup: no house number found near the map pin — please add the address by hand; Neighborhood unknown (no other bar within 1.5 km) — please add it
+Star Club,Downtown / Gaslamp,"431 E Street, Chula Vista, CA 92101",,,,32.714477,-117.160455,node/365318070,bar,,,Address looked up from map location (about 2 m away) — double-check it
+Star Gazer Club,National City,"33 Broadway, Chula Vista, CA 91950",,,,32.647128,-117.095313,node/365317624,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Steves Cabana,Chula Vista,"173 Broadway, Chula Vista, CA 91910",,,,32.642345,-117.09357,node/365317727,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Sunshine Company,Ocean Beach,"5026 Newport Avenue, San Diego, CA 92107",,,,32.747354,-117.251466,node/365317803,bar,,,Address looked up from map location (about 9 m away) — double-check it
+Swan Bar,Normal Heights,"4684 30th Street, San Diego, CA 92116",,,,32.762742,-117.130625,node/12460348821,bar,,,Address looked up from map location (about 11 m away) — double-check it
+Tavern at the Beach,Pacific Beach,"1204 Garnet Avenue, San Diego, CA 92109",,,,32.798452,-117.248071,node/12077349398,bar,,,Address looked up from map location (about 4 m away) — double-check it
+Teris East,El Cajon,"412 West Chase Avenue, El Cajon, CA 92020",,,,32.781016,-116.967177,node/365317830,bar,,,Address looked up from map location (about 6 m away) — double-check it
+Terrace Lounge,Carmel Valley,"5300 Grand del Mar Court, San Diego, CA 92130",,,,32.938285,-117.197131,node/8046167927,bar,https://www.fairmont.com/san-diego/dining/terrace-lounge/,,Address looked up from map location (about 5 m away) — double-check it
+The Caddyshack,El Cajon,"351 West Main Street, El Cajon, CA 92020",,,,32.794573,-116.965618,node/365317709,bar,,,Address looked up from map location (about 0 m away) — double-check it
+The Collective,Pacific Beach,"1255 Garnet Avenue, San Diego, CA 92109",,,,32.7983,-117.247019,node/12080296988,bar,,,Address looked up from map location (about 18 m away) — double-check it
+The Dog,Pacific Beach,"4479 Everts Street, San Diego, CA 92109",,,,32.79784,-117.24792,node/12083742586,bar,,,Address looked up from map location (about 12 m away) — double-check it
+The Falcons Lure,La Mesa,"7743 University Avenue, La Mesa, CA 91941",,,,32.761628,-117.030587,node/365317696,bar,,,Address looked up from map location (about 0 m away) — double-check it
+The Grass Skirt,Pacific Beach,"4408 Bayard Street, San Diego, CA 92109",,,,32.795497,-117.253004,node/1637060098,bar,,,Address looked up from map location (about 40 m away) — double-check it
+The Harp,Ocean Beach,"4941 Newport Avenue, San Diego, CA 92017",,,,32.746109,-117.250118,node/5746612560,pub,,,Address looked up from map location (about 11 m away) — double-check it
+The Hungry Stick,Clairemont,"4664 Clairemont Mesa Boulevard, San Diego, CA 92117",,,,32.834852,-117.189671,node/365318201,bar,,,Address looked up from map location (about 0 m away) — double-check it
+The Landing,El Cajon,"1185 East Main Street, San Diego, CA",,,,32.794559,-116.941115,node/596779118,bar,http://www.thelandingelcajon.com,,Address has no ZIP — please add it; Neighborhood guessed from nearby bars (4 of 4 are in El Cajon) — check it
+The Lion's Share,Downtown / Gaslamp,"629 Kettner Boulevard, San Diego, CA 92101",,,,32.711964,-117.168978,way/31806579,bar,,,Address looked up from map location (about 5 m away) — double-check it
+The Loft,Hillcrest,"3614 5th Avenue, San Diego, CA 92103",,,,32.743622,-117.16074,node/365317776,bar,,,Address looked up from map location (about 1 m away) — double-check it
+The Open Bar,Pacific Beach,"4302 Mission Boulevard, San Diego, CA 92109",,,,32.793795,-117.254853,node/365317816,bar,,,Address looked up from map location (about 3 m away) — double-check it
+The Place,Otay Mesa,"3410 Palm Avenue, San Diego, CA 92154",,,,32.584059,-117.060388,node/365318216,bar,,,Address looked up from map location (about 0 m away) — double-check it
+The Regal,La Mesa,"8362 La Mesa Boulevard, La Mesa, CA 91942",,,,32.765517,-117.018125,node/365318172,bar,,,Address looked up from map location (about 7 m away) — double-check it
+The Shack,,"6941 La Jolla Boulevard, San Diego, CA",,,,32.83264,-117.276681,node/6722531750,bar,https://www.theshackbarandgrill.co,Mo-Su 11:00-02:00,Address has no ZIP — please add it; Neighborhood unknown (no other bar within 1.5 km) — please add it
+The Shout! House,Downtown / Gaslamp,"651 4th Avenue, San Diego, CA 92101",,,,32.712024,-117.160879,node/365317749,bar,https://www.theshouthouse.com,,Address looked up from map location (about 7 m away) — double-check it
+The Tower Bar,City Heights,"4767 Reno Drive, San Diego, CA 92105",,,,32.749377,-117.091807,way/1454283337,bar,,,Address looked up from map location (about 37 m away) — double-check it
+The Waterfront,,,,,,32.767422,-117.228216,way/958573285,bar,https://seaworld.com/san-diego/dining/waterfront/,,"No street address in OpenStreetMap — please add it; Address lookup: nearest address is 228 m from the map pin, too far to trust — please add the address by hand; Neighborhood unknown (no other bar within 1.5 km) — please add it"
+Thorn,Barrio Logan,"1748 National Avenue, San Diego, CA 92113",,,,32.702332,-117.147711,node/5227425024,bar,,,Address looked up from map location (about 41 m away) — double-check it
+Thrusters Lounge,Pacific Beach,"4633 Mission Boulevard, San Diego, CA 92109",,,,32.798161,-117.255679,node/365317324,bar,,,Address looked up from map location (about 1 m away) — double-check it
+tiger!tiger!,North Park,"3025 El Cajon Boulevard, San Diego, CA 92104",,,,32.755068,-117.129542,node/1809560797,pub,,,Address looked up from map location (about 14 m away) — double-check it
+Time Out Sports Tavern,Downtown / Gaslamp,"634 Broadway, San Diego, CA",,,,32.715887,-117.158761,node/11404844857,bar,,,Address has no ZIP — please add it; Neighborhood guessed from nearby bars (5 of 5 are in Downtown / Gaslamp) — check it
+Tinas,City Heights,"1956 54th Street, San Diego, CA 92105",,,,32.725172,-117.084113,node/365317634,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Toronado,North Park,"4026 30th Street, San Diego, CA 92104",,,,32.750858,-117.130505,node/965697545,bar,,,Address looked up from map location (about 1 m away) — double-check it
+Trisler's San Diego Wine Bar,Normal Heights,"8555 Station Village Lane, Carlsbad, CA 92018",,,,32.774046,-117.142569,node/1741841141,bar,https://trislers.com/,,"Address says ""Carlsbad"", which is outside San Diego, but the map pin is in the San Diego area — check the address; Neighborhood guessed from nearby bars (3 of 5 are in Normal Heights) — check it"
+Trislers Wine Bar,Mission Valley,"8233 Station Village Lane, San Diego, CA 92108",,,,32.772966,-117.146851,node/365318052,bar,,,Address looked up from map location (about 72 m away) — double-check it
+True North,North Park,"3813 30th Street, San Diego, CA 92104",,,,32.747661,-117.12982,node/365317470,bar,,,Address looked up from map location (about 5 m away) — double-check it
+Turf Club,Golden Hill,"1116 25th Street, San Diego, CA 92102",,,,32.717314,-117.140518,node/365317622,bar,,,Address looked up from map location (about 18 m away) — double-check it
+Turquoise Cafe Bar Europa,Pacific Beach,"873 Turquoise Street, San Diego, CA",,,,32.808757,-117.257685,node/365317905,bar,https://www.cafebareuropa.com/,,Address has no ZIP — please add it; Neighborhood guessed from nearby bars (5 of 5 are in Pacific Beach) — check it
+Understory Bar,Del Mar,"12841 El Camino Real, San Diego, CA",,,,32.949738,-117.233669,node/12146940536,bar,,,"Address has no ZIP — please add it; Neighborhood guessed from nearby bars (2 of 2 are in Del Mar) — WEAK guess, please check"
+V/ Workout Bar,Chula Vista,"861 District Place, Chula Vista, CA 91914",,,,32.654122,-116.95475,node/6711322037,bar,,,Address looked up from map location (about 54 m away) — double-check it
+Victors Cocktail Lounge,Kearny Mesa / Linda Vista,"4371 Convoy Street, San Diego, CA 92111",,,,32.819383,-117.154451,node/365318276,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Vinya Yoga and Wine Bar,Kearny Mesa / Linda Vista,"6185 Balboa Avenue, San Diego, CA",,,,32.819681,-117.174179,node/2597907064,bar,https://www.vinyasd.com/,,"Address has no ZIP — please add it; Neighborhood guessed from nearby bars (1 of 2 are in Kearny Mesa / Linda Vista) — WEAK guess, please check"
+Werewolf,Downtown / Gaslamp,"424 Market Street, San Diego, CA 92101",,,,32.711944,-117.160762,way/31842628,bar,,,Address looked up from map location (about 20 m away) — double-check it
+West End Pub,Pacific Beach,"5157 La Jolla Boulevard, San Diego, CA",,,,32.807983,-117.261307,node/365317208,bar,https://westendpb.com/,Mo-Fr 11:00-02:00; Sa 10:00-02:00; Su 09:45-02:00,Address has no ZIP — please add it; Neighborhood guessed from nearby bars (5 of 5 are in Pacific Beach) — check it
+Winners Circle,Chula Vista,"429 Broadway, Chula Vista, CA 91910",,,,32.633428,-117.089978,node/365317361,bar,,,Address looked up from map location (about 0 m away) — double-check it
+Working Class,North Park,"4095 30th Street, San Diego, CA 92104",,,,32.752031,-117.129985,node/11045290905,pub,,,Address looked up from map location (about 6 m away) — double-check it
+World Famous I Bar,,,,,,32.695471,-117.200113,node/10936222136,bar,,,No street address in OpenStreetMap — please add it; Address lookup: no house number found near the map pin — please add the address by hand; Neighborhood unknown (no other bar within 1.5 km) — please add it
