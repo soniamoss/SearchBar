@@ -6,8 +6,13 @@ const supabaseClient = window.supabase.createClient(
 const barList = document.querySelector("#bar-list");
 const emptyState = document.querySelector("#empty-state");
 const searchInput = document.querySelector("#bar-search");
+const loadMoreButton = document.querySelector("#load-more");
+
+const BARS_PER_PAGE = 20;
 
 let bars = [];
+let visibleBars = [];
+let visibleCount = BARS_PER_PAGE;
 
 function escapeHTML(value) {
   return String(value ?? "")
@@ -18,46 +23,79 @@ function escapeHTML(value) {
     .replaceAll("'", "&#039;");
 }
 
+function createBarCard(bar, index) {
+  const card = document.createElement("article");
+  card.className = "bar-card";
+
+  const colors = ["purple", "orange", "green"];
+  const symbols = ["✦", "◒", "✺"];
+
+  card.innerHTML = `
+    <div class="bar-image ${colors[index % colors.length]}">
+      ${symbols[index % symbols.length]}
+    </div>
+
+    <div class="bar-card-body">
+      <span class="location">
+        ${escapeHTML(bar.neighborhood || "San Diego")}
+      </span>
+
+      <h2>${escapeHTML(bar.bar_name)}</h2>
+
+      <p class="bar-address">
+        ${escapeHTML(bar.address || "Address unavailable")}
+      </p>
+    </div>
+  `;
+
+  return card;
+}
+
 function displayBars(barData) {
+  if (!barList) return;
+
+  visibleBars = barData;
+  barList.innerHTML = "";
+  visibleCount = BARS_PER_PAGE;
+
+  if (visibleBars.length === 0) {
+    if (emptyState) {
+      emptyState.hidden = false;
+    }
+
+    if (loadMoreButton) {
+      loadMoreButton.hidden = true;
+    }
+
+    return;
+  }
+
+  if (emptyState) {
+    emptyState.hidden = true;
+  }
+
+  renderVisibleBars();
+}
+
+function renderVisibleBars() {
   if (!barList) return;
 
   barList.innerHTML = "";
 
-  if (barData.length === 0) {
-    emptyState.hidden = false;
-    return;
-  }
+  const barsToShow = visibleBars.slice(0, visibleCount);
 
-  emptyState.hidden = true;
-
-  barData.forEach((bar, index) => {
-    const card = document.createElement("article");
-    card.className = "bar-card";
-
-    const colors = ["purple", "orange", "green"];
-    const symbols = ["✦", "◒", "✺"];
-
-    card.innerHTML = `
-      <div class="bar-image ${colors[index % colors.length]}">
-        ${symbols[index % symbols.length]}
-      </div>
-      <div class="bar-card-body">
-        <span class="location">${escapeHTML(bar.neighborhood)}</span>
-        <h2>${escapeHTML(bar.bar_name)}</h2>
-        <p>
-          ${escapeHTML(bar.music_type || "Music details coming soon")}
-          · ${escapeHTML(bar.vibe || "Vibe details coming soon")}
-          · Best on ${escapeHTML(bar.best_day || "various days")}
-        </p>
-        <div class="rating">
-          ★ ${escapeHTML(bar.overall_rating || "N/A")}
-          <span>Safety ${escapeHTML(bar.safety_rating || "N/A")}</span>
-        </div>
-      </div>
-    `;
-
-    barList.appendChild(card);
+  barsToShow.forEach((bar, index) => {
+    barList.appendChild(createBarCard(bar, index));
   });
+
+  if (loadMoreButton) {
+    loadMoreButton.hidden = visibleCount >= visibleBars.length;
+  }
+}
+
+function loadMoreBars() {
+  visibleCount += BARS_PER_PAGE;
+  renderVisibleBars();
 }
 
 async function loadBars() {
@@ -81,7 +119,7 @@ async function loadBars() {
     return;
   }
 
-  bars = data;
+  bars = data || [];
   displayBars(bars);
 }
 
@@ -92,10 +130,7 @@ function filterBars() {
     const searchableText = [
       bar.bar_name,
       bar.neighborhood,
-      bar.music_type,
-      bar.vibe,
-      bar.best_day,
-      bar.description
+      bar.address
     ]
       .filter(Boolean)
       .join(" ")
@@ -116,9 +151,7 @@ function filterBy(value) {
     const searchableText = [
       bar.bar_name,
       bar.neighborhood,
-      bar.music_type,
-      bar.vibe,
-      bar.best_day
+      bar.address
     ]
       .filter(Boolean)
       .join(" ")
@@ -143,5 +176,7 @@ searchInput?.addEventListener("keydown", (event) => {
     filterBars();
   }
 });
+
+loadMoreButton?.addEventListener("click", loadMoreBars);
 
 loadBars();
