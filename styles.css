@@ -65,6 +65,35 @@ a {
   letter-spacing: -0.04em;
 }
 
+.bar-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.7rem;
+  flex-wrap: wrap;
+}
+
+.bar-type,
+.bar-music {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.bar-type {
+  font-weight: 700;
+}
+
+.bar-music::before {
+  content: "·";
+  margin-right: 0.6rem;
+  color: var(--muted);
+}
+
+.bar-address {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+}
+
 .load-more-container {
   display: flex;
   justify-content: center;
@@ -485,9 +514,9 @@ a {
 }
 
 .bar-image {
+  min-height: 145px;
   display: grid;
   place-items: center;
-  height: 145px;
   color: white;
   font-size: 3rem;
 }
@@ -501,8 +530,15 @@ a {
 }
 
 .red {
-  background: var(--red);
-  color: var(--lightred);
+  background: #c8102e;
+}
+
+.blue {
+  background: #315b8a;
+}
+
+.green {
+  background: #4f7d68;
 }
 
 .bar-card-body {

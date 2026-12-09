@@ -55,6 +55,7 @@ const HEADER_ALIASES = {
   best_days: ['best_days', 'bestdays', 'best days', 'best days to go', 'days'],
   latitude: ['latitude', 'lat'],
   longitude: ['longitude', 'lng', 'lon', 'long'],
+  type: ["type", "bar type", "category"],
 };
 
 // Fallback when a row has no neighborhood: derive it from the ZIP code.
@@ -155,11 +156,8 @@ export function mapHeaders(headers) {
   return map;
 }
 
-// A downloaded bar nobody has filled in yet: both music_type and best_days are blank.
-// These are skipped quietly (not errors) so a half-finished sheet can still be loaded.
 export function isUnfilled(row, cols) {
-  const get = (f) => (cols[f] ? clean(row[cols[f]]) : '');
-  return !get('music_type') && !get('best_days');
+  return false;
 }
 
 export function buildBar(row, cols) {
@@ -175,6 +173,8 @@ export function buildBar(row, cols) {
   const address = clean(get('address'));
   if (!address) errors.push('address is required');
 
+  const type = clean(get("type")) || null;
+
   let neighborhood = toTitleCase(get('neighborhood'));
   if (!neighborhood) {
     const zip = address.match(/\b(9\d{4})\b/)?.[1];
@@ -183,7 +183,7 @@ export function buildBar(row, cols) {
   if (!neighborhood) errors.push('neighborhood is required (and could not be derived from the ZIP code)');
 
   const music_type = toEnum(get('music_type'), MUSIC_TYPES, MUSIC_ALIASES);
-  if (music_type === null) errors.push('music_type is required');
+  //if (music_type === null) errors.push('music_type is required');
   if (music_type === undefined) errors.push(`music_type "${clean(get('music_type'))}" is not one of ${MUSIC_TYPES.join(', ')}`);
 
   const vibe = toEnum(get('vibe'), VIBES, VIBE_ALIASES);
@@ -191,17 +191,18 @@ export function buildBar(row, cols) {
 
   const { days: best_days, bad } = toDays(get('best_days'));
   if (bad.length) errors.push(`best_days has unknown value(s): ${bad.join(', ')}`);
-  if (!best_days.length) errors.push('best_days needs at least one day');
+  //if (!best_days.length) errors.push('best_days needs at least one day');
 
   const latitude = toCoord(get('latitude'), -90, 90);
   const longitude = toCoord(get('longitude'), -180, 180);
   if (latitude === undefined || longitude === undefined) errors.push('latitude/longitude is not a valid number');
   else if ((latitude === null) !== (longitude === null)) errors.push('latitude and longitude must both be filled in (or both left blank)');
 
+  
   if (errors.length) return { errors };
   return {
     bar: {
-      bar_name, neighborhood, address, music_type, vibe, best_days,
+      bar_name, neighborhood, address, type, music_type, vibe, best_days,
       latitude, longitude, updated_at: new Date().toISOString(),
     },
   };

@@ -46,7 +46,7 @@
         <input
           id="bar-search"
           type="search"
-          placeholder="Try “Gaslamp” or “North Park”"
+          placeholder="Try “Gaslamp” or “NightClub”"
         />
 
         <button class="button primary" onclick="filterBars()">
@@ -55,19 +55,19 @@
       </div>
 
       <div class="filter-row">
-        <button class="filter active-filter" onclick="showAll()">
+        <button class="filter active-filter" onclick="showAll(this)">
           All bars
         </button>
 
-        <button class="filter" onclick="filterBy('Gaslamp')">
+        <button class="filter" onclick="filterBy('Gaslamp', this)">
           Gaslamp
         </button>
 
-        <button class="filter" onclick="filterBy('College')">
+        <button class="filter" onclick="filterBy('College', this)">
           College Area
         </button>
 
-        <button class="filter" onclick="filterBy('North Park')">
+        <button class="filter" onclick="filterBy('North Park', this)">
           North Park
         </button>
 
@@ -86,7 +86,7 @@
       </button>
     </div>
     
-  </main>
+  </main><
 
   <footer class="site-footer">
     <span>© 2026 SearchBar</span>

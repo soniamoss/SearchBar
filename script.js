@@ -27,7 +27,7 @@ function createBarCard(bar, index) {
   const card = document.createElement("article");
   card.className = "bar-card";
 
-  const colors = ["purple", "orange", "green"];
+  const colors = ["purple", "orange", "red", "blue"];
   const symbols = ["✦", "◒", "✺"];
 
   card.innerHTML = `
@@ -42,9 +42,21 @@ function createBarCard(bar, index) {
 
       <h2>${escapeHTML(bar.bar_name)}</h2>
 
+     <div class="bar-meta">
+        <span class="bar-type">
+          ${escapeHTML(bar.type || "Bar type coming soon")}
+        </span>
+
+        <span class="bar-music">
+          ${escapeHTML(bar.music_type || "Music details coming soon")}
+        </span>
+      </div>
+
       <p class="bar-address">
         ${escapeHTML(bar.address || "Address unavailable")}
       </p>
+
+      
     </div>
   `;
 
@@ -142,7 +154,19 @@ function filterBars() {
   displayBars(filteredBars);
 }
 
-function filterBy(value) {
+function setActiveFilter(button) {
+  document.querySelectorAll(".filter").forEach((filterButton) => {
+    filterButton.classList.remove("active-filter");
+  });
+
+  if (button) {
+    button.classList.add("active-filter");
+  }
+}
+
+function filterBy(value, button) {
+  setActiveFilter(button);
+
   if (searchInput) {
     searchInput.value = value;
   }
@@ -163,7 +187,9 @@ function filterBy(value) {
   displayBars(filteredBars);
 }
 
-function showAll() {
+function showAll(button) {
+  setActiveFilter(button);
+
   if (searchInput) {
     searchInput.value = "";
   }
